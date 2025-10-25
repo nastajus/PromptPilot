@@ -1,0 +1,40 @@
+# Upgrades: Managing Framework Instances
+
+This guide covers upgrading an app’s `app/framework/` instance from PromptPilot.
+
+## Options
+
+1) Submodule (recommended)
+- Pin `app/framework/` as a submodule to a tagged PromptPilot release.
+- To upgrade: bump the submodule to a newer tag, review the changelog, resolve conflicts, test.
+
+2) Vendored Copy (with tooling)
+- Copy selected framework files into `app/framework/`.
+- Use `tools/sync_instance.py` to create a migration checklist and copy updates safely.
+
+## Gated Upgrade Flow
+
+Trigger: `[app] upgrade: app/framework <- promptpilot@vX.Y.Z`
+
+Steps
+1) Dry-run: generate a diff/migration report (no files changed)
+2) Review: read `docs/CHANGELOG.md` for breaking changes; check `docs/Architecture.md` mini-ADRs
+3) Apply: perform the sync (or submodule tag bump)
+4) Migrate: follow the auto-generated checklist (if any)
+5) Test: run build/tests; verify app behavior
+6) Commit: conventional commit with area tags, e.g. `chore(app): upgrade framework to vX.Y.Z`
+
+## What’s Included/Excluded
+
+Included by default: `docs/ai/`, `docs/Working-Agreements.md`, `docs/Runbook.md`, `docs/ai/Sources.md`, tooling under `tools/`.
+
+Excluded by default: `docs/transcripts/`, `docs/CHANGELOG.md` (app has its own), `docs/Roadmap.md` (app’s roadmap), any app-specific overrides.
+
+## Tooling
+
+`tools/sync_instance.py` supports:
+- Source: this repo (PromptPilot)
+- Target: `app/framework/` path
+- Modes: `--dry-run` (report only) and `--apply`
+- Ignore patterns via a built-in list and optional `.promptpilotignore`
+
