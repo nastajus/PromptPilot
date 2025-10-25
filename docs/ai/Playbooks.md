@@ -1,0 +1,28 @@
+# Playbooks
+
+These flows define how changes proceed and which docs are touched.
+
+## Feature / Enhancement
+1) Clarify acceptance and constraints.
+2) Update `docs/Roadmap.md` (Now/Next/Later).
+3) If design changes, add mini-ADR in `docs/Architecture.md`.
+4) Implement change.
+5) Update `docs/CHANGELOG.md` on release.
+6) Log prompt + response in `docs/transcripts/`.
+
+## Bug Fix
+1) Capture repro, expected vs actual in transcript.
+2) Identify root cause; record in `docs/ai/Decision-Log.md`.
+3) Implement fix + minimal tests if applicable.
+4) Update `docs/CHANGELOG.md` on release.
+
+## Refactor
+1) Define motivation and scope in transcript.
+2) Note structural decisions in `docs/Architecture.md` if applicable.
+3) Implement in small, safe steps.
+4) If refactor targets PromptPilot (framework rules/docs/tools), classify as `refactor(fw)` and add an entry in `docs/ai/Decision-Log.md`.
+5) Update `docs/CHANGELOG.md` Unreleased if user-facing.
+
+## Docs
+1) Update relevant files with concise, actionable content.
+2) Reference the change in transcript for traceability.

@@ -1,0 +1,24 @@
+# Project Overview
+
+## Vision
+A compact, practical framework to collaborate with an AI coding agent from inception to release and maintenance, minimizing manual coding while keeping decisions traceable and process light.
+
+## Goals
+- Minimize document surface area yet remain complete enough for real delivery
+- Make agent actions predictable via clear playbooks and guardrails
+- Log prompts/decisions for traceability and learning
+- Be stack-agnostic and reusable as a template
+
+## Non-Goals
+- Heavyweight governance or complex tooling
+- Recreating enterprise-scale process artifacts
+
+## Success Metrics (initial)
+- Time from prompt → merged change
+- Prompt-to-change predictability (agent follows playbooks)
+- Decision traceability (prompt → decision → commit → changelog)
+- Ease of reuse (turn into template; low edits needed)
+
+## Scope
+- Phase 1: finalize docs + process
+- Phase 2: build a sample application using this framework

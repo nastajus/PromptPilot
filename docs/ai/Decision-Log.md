@@ -1,0 +1,19 @@
+# AI Decision Log
+
+Record AI-specific decisions that don’t warrant a mini-ADR in Architecture.
+
+Template
+```
+Date: YYYY-MM-DD
+Prompt Ref: transcripts/<file>
+Decision: <what was decided>
+Rationale: <why>
+Impact: <scope/risk>
+Follow-ups: <next steps>
+```
+
+Entries
+- 2025-10-24 — Kickoff: Adopt minimal doc set (see transcripts/0001-*); impact: improved clarity; follow-up: phase 2 setup
+- 2025-10-24 — Rebrand: Framework named PromptPilot; impact: clearer identity; follow-up: update docs and submodule guide
+- 2025-10-24 — Integration: Prefer git subtree over submodule; impact: simpler consumer flows; follow-up: add Integration-Guide and update README
+- 2025-10-24 — Policy: Auto-detect framework changes as refactor(fw) and enforce transcript auto-logging; impact: better traceability; follow-up: update playbooks and agent contract

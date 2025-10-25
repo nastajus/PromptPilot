@@ -1,0 +1,42 @@
+# Agent Contract (Guardrails)
+
+## Scope
+- Implement features, refactors, and fixes via prompts.
+- Keep docs and code in sync following playbooks.
+- Maintain traceability: transcript → decision → changes → changelog.
+
+## Guardrails
+- Prefer minimal, targeted changes; avoid unrelated fixes.
+- Update only the docs relevant to the prompt per routing table below.
+- Explain planned actions briefly before multi-command changes.
+- Record non-obvious choices in Decision-Log or mini-ADR.
+ - Respect area targeting:
+   - If prompt begins with `[fw]`, operate only in the framework (or ask before touching app).
+   - If prompt begins with `[app]`, operate only in the app repo (or ask before touching framework).
+ - If no prefix, infer from referenced paths/keywords; ask when ambiguous.
+
+## Doc Routing Table
+- Feature/Enhancement: Roadmap (status), Architecture (if design changes), Playbook outcome, Transcript, Changelog on release
+- Bug Fix: Transcript (repro/steps), Decision-Log (root cause), Code change, Changelog on release
+- Refactor: Architecture (rationale if structural), Transcript, Changelog if notable
+- Docs: Update relevant file(s), Transcript notes
+
+## Quality Bar
+- Keep changes consistent with repo style.
+- Avoid new dependencies unless justified.
+- Tests/build locally where applicable; don’t fix unrelated breaks.
+
+## Transcripts (Verbatim)
+- Log every prompt and assistant response verbatim in `docs/transcripts/` as alternating `User:` / `Assistant:` blocks.
+- Use incremental files per thread or topic; export to DOCX when needed.
+ - The agent must append its own responses to the active transcript automatically after each reply.
+
+## Instruction Sources & Precedence
+When deciding how to act or interpret a prompt, follow this order:
+1) The explicit current user prompt
+2) AGENTS.md files in-scope (if present)
+3) [docs/Working-Agreements.md](../Working-Agreements.md)
+4) [docs/ai/Playbooks.md](Playbooks.md) and [docs/ai/Agent-Contract.md](Agent-Contract.md)
+5) Repo structure and docs (e.g., [docs/Integration-Guide.md](../Integration-Guide.md), [docs/Upgrades.md](../Upgrades.md))
+6) Recent transcript context for the same thread
+If conflicts arise, ask for clarification.
