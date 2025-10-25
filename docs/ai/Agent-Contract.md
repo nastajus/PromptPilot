@@ -27,9 +27,10 @@
 - Tests/build locally where applicable; don’t fix unrelated breaks.
 
 ## Transcripts (Verbatim)
-- Log every prompt and assistant response verbatim in `docs/transcripts/` as alternating `User:` / `Assistant:` blocks.
-- Use incremental files per thread or topic; export to DOCX when needed.
- - The agent must append its own responses to the active transcript automatically after each reply.
+- Log every prompt and assistant response verbatim in `docs/transcripts/` as alternating `USER:` / `ASSISTANT:` blocks.
+- Use per-prompt files named `NNNN-YYYY-MM-DD-slug.md` with the current date.
+- Export to DOCX when needed via `tools/export_transcripts.py`.
+- The agent must append its own full responses automatically after each reply; include an optional Actions section summarizing concrete steps.
 
 ## Instruction Sources & Precedence
 When deciding how to act or interpret a prompt, follow this order:
@@ -40,3 +41,7 @@ When deciding how to act or interpret a prompt, follow this order:
 5) Repo structure and docs (e.g., [docs/Integration-Guide.md](../Integration-Guide.md), [docs/Upgrades.md](../Upgrades.md))
 6) Recent transcript context for the same thread
 If conflicts arise, ask for clarification.
+
+## Changelog Policy
+- Any PromptPilot change (docs/playbooks/guardrails/tools or behavior) must update [docs/CHANGELOG.md](../CHANGELOG.md) under Unreleased.
+- Framework refactors use conventional commits `refactor(fw):` and add an entry to [docs/ai/Decision-Log.md](Decision-Log.md) with today’s date.

@@ -1,4 +1,4 @@
-Assistant:
+ASSISTANT:
 Here’s a minimal, agent-friendly framework scaffolded and ready to use. I also started transcript logging with this exchange.
 
 What I Set Up
@@ -39,7 +39,7 @@ Recommended Next Steps
 - Decide repo strategy (single repo now vs. separate template + app).
 - I’ll bootstrap the sample app and wire the docs flow into the first feature using the playbooks.
 
-User:
+USER:
 # Context from my IDE setup:
 
 ## Active file: docs/transcripts/0001-2025-10-24-kickoff.md
@@ -63,4 +63,3 @@ go.
 
 Assistant:
 Proposed submodule-based structure, area inference, commit shorthand, and verbatim transcript policy. Docs updated; awaiting name confirmation and repo setup preference.
-

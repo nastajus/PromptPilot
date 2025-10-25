@@ -11,17 +11,18 @@ except Exception as e:
 
 
 def parse_messages(text: str):
-    # Very simple alternating parser based on 'User:' / 'Assistant:' labels
+    # Alternating parser; accepts 'User:'/'Assistant:' or 'USER:'/'ASSISTANT:' (case-insensitive)
     blocks = []
     current_role = None
     current_lines = []
     for line in text.splitlines():
-        if line.strip() == "User:":
+        token = line.strip().rstrip(':').lower()
+        if token == "user":
             if current_role and current_lines:
                 blocks.append((current_role, "\n".join(current_lines).strip()))
             current_role = "User"
             current_lines = []
-        elif line.strip() == "Assistant:":
+        elif token == "assistant":
             if current_role and current_lines:
                 blocks.append((current_role, "\n".join(current_lines).strip()))
             current_role = "Assistant"
@@ -42,8 +43,8 @@ def export_md_to_docx(md_path: Path, out_path: Path):
     doc.add_heading(md_path.stem, level=1)
     for role, content in parse_messages(text):
         p = doc.add_paragraph()
-        run = p.add_run(f"{role}: \n{content}\n")
-        if role == "User":
+        run = p.add_run(f"{role.upper()}: \n{content}\n")
+        if role.lower() == "user":
             p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
         else:
             p.alignment = WD_ALIGN_PARAGRAPH.LEFT
@@ -69,4 +70,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

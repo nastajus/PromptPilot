@@ -1,10 +1,15 @@
 # Changelog
 
-All notable changes to this project will be documented here.
+All notable changes to PromptPilot are documented here. Follow Keep a Changelog.
 
 ## [Unreleased]
+- Clarify transcript uppercase formatting and per-prompt file naming with current date
+- Add clickable links across docs and file map
+- Strengthen automatic changelog and decision logging policies
+
+## [0.1.0] - 2025-10-25
 - Initialize minimal agentic docs framework and transcript logging
 - Rebrand framework to PromptPilot
-- Add duplication pattern, upgrade guide, and sync tool
-- Switch recommended integration to git subtree; add Integration-Guide
+- Add duplication pattern, upgrade guide, and instance sync tool
+- Recommend git subtree; add Integration-Guide
 - Add refactor auto-detection for framework changes; clarify transcript auto-logging

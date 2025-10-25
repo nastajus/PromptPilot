@@ -1,4 +1,4 @@
-User:
+USER:
 i like the name PromptPilot, let's go with that.
 
 
@@ -35,6 +35,53 @@ give me some next steps. also, i do want a transcript saved of this prompt as we
 
 ok go. show me what you got.
 
-Assistant:
-Rebranded to PromptPilot, added duplication + upgrade guidance, instruction sources/precedence, and a sync tool. Prepared next steps and routing advice below.
+ASSISTANT:
+Renamed the framework to PromptPilot, refined the submodule/duplication approach, added an upgrade plan and a sources-of-truth doc, and saved your latest prompt as a transcript.
 
+What Changed
+- Rebrand: Updated names to PromptPilot across docs and guides.
+- Duplication pattern: Documented app-level `app/framework/` instance and how to upgrade it.
+- Upgrades: Added `docs/Upgrades.md` and `tools/sync_instance.py` for gated upgrades (dry-run, migrate, apply).
+- Sources/precedence: Added `docs/ai/Sources.md` and precedence section in `docs/ai/Agent-Contract.md`.
+- Transcripts: Logged your latest prompt in `docs/transcripts/0003-2025-10-24-duplication-upgrades.md`. Kept single-source-of-truth transcripts within PromptPilot, as requested.
+- Clean separation: Removed sample-app specifics from framework docs (kept generic references to “sample app”).
+
+Recommended Structure
+- App repo (primary)
+  - `framework/` — submodule → PromptPilot (active dev or tracking main)
+  - `app/` — your application code
+  - `app/framework/` — PromptPilot instance for the app
+    - Submodule pinned to a release tag (recommended), or
+    - Vendored copy kept in sync via `tools/sync_instance.py`
+  - App’s own README/CHANGELOG/etc.
+
+Upgrade Flow
+- Preferred: submodule in `app/framework/` pinned to a PromptPilot tag.
+  - To upgrade: bump to a newer tag, review `docs/CHANGELOG.md`, test, commit with `chore(app): upgrade framework to vX.Y.Z`.
+- Alternative (vendored): use `tools/sync_instance.py` from the app repo root:
+  - Dry-run: `python framework/tools/sync_instance.py framework app/framework`
+  - Apply: add `--apply` when ready
+  - Follow `docs/Upgrades.md` migration checklist and retest.
+
+Prompt Targeting & Predictability
+- Shorthand prefixes:
+  - `[fw]` → operate only in PromptPilot (framework)
+  - `[app]` → operate only in the app
+- Auto-inference if no prefix:
+  - Mentions `framework/`, guardrails, playbooks, agent docs → framework
+  - Mentions app files/features/UX → app
+  - Ambiguous → I’ll ask
+- Instruction sources order: prompt → AGENTS.md → Working-Agreements → Playbooks & Agent-Contract → repo docs (Submodule-Guide, Upgrades) → recent transcript. See `docs/ai/Sources.md`.
+
+Concurrency Guidance
+- Keep all transcripts centralized in PromptPilot for now.
+- Use conventional commits with area tags: `feat(fw):`, `fix(app):`, etc.
+- Keep app’s own `CHANGELOG.md`, `Roadmap.md`, etc., separate from PromptPilot’s.
+- For cross-cutting work, split commits where feasible; otherwise reference both areas in the body and transcript link.
+
+Next Steps
+- Confirm you want to proceed with subtree for both `framework/` and the optional `app/framework/` instance.
+- If yes, I can:
+  - Scaffold a minimal app folder using `tools/scaffold_app.py <target-app-repo>`.
+  - Provide exact commands to wire PromptPilot via subtree into that app.
+  - Tag PromptPilot (e.g., `v0.1.0`) so you can pin `app/framework` to a stable point.

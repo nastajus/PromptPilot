@@ -61,19 +61,24 @@ If you prefer submodules, see `docs/Integration-Guide.md` for commands. Subtrees
 
 ## File Map
 
-- docs/Overview.md — Vision, goals, non-goals, success metrics
-- docs/Roadmap.md — Single backlog and milestones
-- docs/Architecture.md — High-level design + mini-ADR sections
-- docs/Working-Agreements.md — Process, branching, release cadence
-- docs/Runbook.md — How to run, build, test, export transcripts
-- docs/CHANGELOG.md — Releases (Keep a Changelog format)
-- docs/ai/Agent-Contract.md — Agent scope, guardrails, doc routing table
-- docs/ai/Prompting-Guide.md — Prompt format + tags
-- docs/ai/Playbooks.md — Feature/refactor/bug/docs workflows
-- docs/ai/Decision-Log.md — AI-related decisions not covered by ADRs
-- docs/transcripts/ — Logged exchanges; optional DOCX export
-- docs/templates/ — Prompt templates for Feature/Bug
-- tools/export_transcripts.py — Optional transcript → DOCX exporter
+- [docs/Overview.md](docs/Overview.md) — Vision, goals, non-goals, success metrics
+- [docs/Roadmap.md](docs/Roadmap.md) — Single backlog and milestones
+- [docs/Architecture.md](docs/Architecture.md) — High-level design + mini-ADR sections
+- [docs/Working-Agreements.md](docs/Working-Agreements.md) — Process, branching, release cadence
+- [docs/Runbook.md](docs/Runbook.md) — How to run, build, test, export transcripts
+- [docs/CHANGELOG.md](docs/CHANGELOG.md) — Releases (Keep a Changelog format)
+- [docs/ai/Agent-Contract.md](docs/ai/Agent-Contract.md) — Agent scope, guardrails, doc routing table
+- [docs/ai/Prompting-Guide.md](docs/ai/Prompting-Guide.md) — Prompt format + tags
+- [docs/ai/Playbooks.md](docs/ai/Playbooks.md) — Feature/refactor/bug/docs workflows
+- [docs/ai/Decision-Log.md](docs/ai/Decision-Log.md) — AI-related decisions not covered by ADRs
+- [docs/ai/Sources.md](docs/ai/Sources.md) — Instruction sources and precedence
+- [docs/Integration-Guide.md](docs/Integration-Guide.md) — Subtree/submodule integration
+- [docs/Upgrades.md](docs/Upgrades.md) — Upgrading PromptPilot instances
+- [docs/transcripts/](docs/transcripts) — Logged exchanges; optional DOCX export
+- [docs/templates/](docs/templates) — Prompt templates for Feature/Bug
+- [tools/export_transcripts.py](tools/export_transcripts.py) — Optional transcript → DOCX exporter
+- [tools/sync_instance.py](tools/sync_instance.py) — Sync vendored instance in app/framework
+- [tools/scaffold_app.py](tools/scaffold_app.py) — Create minimal app skeleton
 
 ## Repos Strategy
 
