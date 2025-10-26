@@ -14,8 +14,13 @@ Single backlog: Now / Next / Later.
 ## Later
 - Promote PromptPilot to a reusable template
 - Add optional automation (pre-commit hooks, transcript indexer)
+- Finalize minimal docs and playbooks (carried over)
+- Stand up transcript logging and export path (carried over)
+- Choose stack and scope for the sample app (carried over)
+- Bootstrap app and wire CI basics (carried over)
+- Extract docs into a reusable template repo (carried over)
 
 ## Milestones (draft)
 - M1: Framework ready (Phase 1 complete)
-- M2: Emotion Wheel MVP (Phase 2 base)
+- M2: Placeholder “Test Driver” app created and driven end-to-end by PromptPilot (Phase 2 base)
 - M3: Template repo published and reused

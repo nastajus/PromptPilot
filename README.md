@@ -73,6 +73,7 @@ If you prefer submodules, see `docs/Integration-Guide.md` for commands. Subtrees
 - [docs/ai/Decision-Log.md](docs/ai/Decision-Log.md) — AI-related decisions not covered by ADRs
 - [docs/Integration-Guide.md](docs/Integration-Guide.md) — Subtree/submodule integration
 - [docs/Upgrades.md](docs/Upgrades.md) — Upgrading PromptPilot instances
+- [docs/File-Structure.md](docs/File-Structure.md) — Source and instance layouts; sync policy
 - [docs/transcripts/](docs/transcripts) — Logged exchanges; optional DOCX export
 - [docs/templates/](docs/templates) — Prompt templates for Feature/Bug
 - [tools/export_transcripts.py](tools/export_transcripts.py) — Optional transcript → DOCX exporter
@@ -94,6 +95,10 @@ Notes
 - Prefer the smallest coherent change that satisfies the prompt.
 
 Synchronization Policy: This section mirrors the canonical section in [docs/ai/Agent-Contract.md](docs/ai/Agent-Contract.md). Any change to one must update the other in the same commit.
+
+## File Structure
+
+See [docs/File-Structure.md](docs/File-Structure.md) for the current repository tree and an example consumer app layout. Keep it updated when structure changes.
 
 ## Repos Strategy
 

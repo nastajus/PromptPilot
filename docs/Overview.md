@@ -8,6 +8,9 @@ A compact, practical framework to collaborate with an AI coding agent from incep
 - Make agent actions predictable via clear playbooks and guardrails
 - Log prompts/decisions for traceability and learning
 - Be stack-agnostic and reusable as a template
+- Rigorously define and maintain file system layout for:
+  - PromptPilot source (root framework under active development), and
+  - The app instance (`app/framework`) that can include user/vendor overrides while tracking PromptPilot updates
 
 ## Non-Goals
 - Heavyweight governance or complex tooling

@@ -15,3 +15,9 @@ python tools/export_transcripts.py docs/transcripts out/transcripts-docx
 
 Each transcript file should alternate `User:` / `Assistant:` blocks.
 
+## Link Audit
+Check that all `docs/*.md` files (excluding transcripts) are linked from `README.md`:
+
+```
+python tools/link_audit.py
+```

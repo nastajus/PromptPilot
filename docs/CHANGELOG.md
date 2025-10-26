@@ -8,6 +8,8 @@ All notable changes to PromptPilot are documented here. Follow Keep a Changelog.
 - Strengthen automatic changelog and decision logging policies
 - Consolidate Instruction Sources into Agent-Contract; mirror in README; remove Sources.md
 - Update Upgrades to prefer subtree and adjust commands; generalize agreements wording
+- Add Roadmap policy (no callous deletions; criteria to remove/move)
+- Add File-Structure guide and sync policy; add link audit tool and Runbook entry
 
 ## [0.1.0] - 2025-10-25
 - Initialize minimal agentic docs framework and transcript logging

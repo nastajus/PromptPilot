@@ -27,6 +27,22 @@
 ## Commits
 - Conventional commits with area tags, e.g. `feat(fw):`, `fix(app):`, `docs(fw):`.
 
+## Roadmap Policy
+- Do not delete items from Now/Next/Later without one of:
+  - Implemented and linked to a release entry in `docs/CHANGELOG.md`, or
+  - Explicitly removed by the user with a transcript reference, or
+  - Moved between sections with a note stating the reason (e.g., reprioritized) and a transcript reference.
+- When unsure, move to Later with a short note instead of deleting.
+
+## Link Hygiene Policy
+- Any new or renamed `.md` file under `docs/` must be linked in `README.md` (File Map) or appropriately from related docs.
+- Maintain cross-links between policy sections (e.g., Instruction Sources mirrored in README and Agent-Contract).
+- Use `tools/link_audit.py` to report unlinked docs and fix before commit.
+
+## File Structure Sync
+- Keep `docs/File-Structure.md` in sync with the actual repository layout and integration guidance.
+- Any structural change to directories or key files must update that document in the same commit.
+
 ## Document Routing (summary)
 - Feature/refactor: Playbook → Roadmap tick, Architecture if design changed, Changelog on release
 - Bug: Playbook → Transcript + Decision-Log (root cause), Changelog on fix
