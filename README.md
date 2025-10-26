@@ -1,4 +1,4 @@
-# PromptPilot — Minimal Agentic Project Template
+﻿# PromptPilot — Minimal Agentic Project Template
 
 Purpose: a lightweight documentation + process framework to work with an AI coding agent end-to-end (inception → release → maintenance) while keeping cognitive load low.
 
@@ -12,52 +12,52 @@ Use this as a template for future projects or adapt per stack.
 
 ## Quickstart
 
-1) Review `docs/Overview.md` and edit vision/scope.
-2) Skim `docs/ai/Agent-Contract.md` and `docs/ai/Playbooks.md` to see how requests are routed and which docs are updated.
-3) Log prompts in `docs/transcripts/` (this repo already includes the kickoff exchange).
-4) Use `docs/templates/` when writing new prompts (Feature/Bug).
-5) Keep `docs/Roadmap.md` as the single backlog (Now/Next/Later) and record notable decisions inline as mini-ADRs in `docs/Architecture.md` or `docs/ai/Decision-Log.md` if AI-specific.
+1) Review docs/Overview.md and edit vision/scope.
+2) Skim docs/ai/Agent-Contract.md and docs/ai/Playbooks.md to see how requests are routed and which docs are updated.
+3) Log prompts in docs/transcripts/ (this repo already includes the kickoff exchange).
+4) Use docs/templates/ when writing new prompts (Feature/Bug).
+5) Keep docs/Roadmap.md as the single backlog (Now/Next/Later) and record notable decisions inline as mini-ADRs in docs/Architecture.md or docs/ai/Decision-Log.md if AI-specific.
 
 ## Using as a Subtree (recommended)
 
 Recommended structure for an app repo that consumes this framework via git subtree:
 
-```
+`
 app-repo/
   framework/           # git subtree add -> this repo (PromptPilot)
   app/                 # your application code
   README.md            # app-level readme
-```
+`
 
-Add as subtree (squashed history, tracking `main`):
+Add as subtree (squashed history, tracking main):
 
-```
+`
 git remote add promptpilot <this-repo-url>
 git subtree add --prefix framework promptpilot main --squash
-```
+`
 
 Pull updates later:
 
-```
+`
 git subtree pull --prefix framework promptpilot main --squash
-```
+`
 
 ### Duplication Pattern (optional)
 For isolation during concurrent development, mirror the framework into the app too:
 
-```
+`
 app-repo/
   framework/        # subtree -> PromptPilot (active development)
   app/
     framework/      # instance of PromptPilot (release snapshot or subtree pinned to a tag)
-```
+`
 
-Upgrade options for `app/framework/`:
-- Subtree pinned to a release tag → `git subtree pull --prefix app/framework promptpilot vX.Y.Z --squash`
-- Vendored copy synced by `tools/sync_instance.py` (in this repo) with a migration checklist
+Upgrade options for pp/framework/:
+- Subtree pinned to a release tag → git subtree pull --prefix app/framework promptpilot vX.Y.Z --squash
+- Vendored copy synced by 	ools/sync_instance.py (in this repo) with a migration checklist
 
 ### Alternative: Submodule
-If you prefer submodules, see `docs/Integration-Guide.md` for commands. Subtrees are simpler for consumers and avoid nested submodule gotchas.
+If you prefer submodules, see docs/Integration-Guide.md for commands. Subtrees are simpler for consumers and avoid nested submodule gotchas.
 
 ## File Map
 
@@ -77,7 +77,7 @@ If you prefer submodules, see `docs/Integration-Guide.md` for commands. Subtrees
 - [docs/Policy-Handbook.md](docs/Policy-Handbook.md) — Single home for operating policies
 - [docs/transcripts/](docs/transcripts) — Logged exchanges; optional DOCX export
 - [docs/templates/](docs/templates) — Prompt templates for Feature/Bug
-- [tools/export_transcripts.py](tools/export_transcripts.py) — Optional transcript → DOCX exporter
+- [tools/export_transcripts.py](tools/export_transcripts.py) — Optional transcript to DOCX exporter
 - [tools/sync_instance.py](tools/sync_instance.py) — Sync vendored instance in app/framework
 - [tools/scaffold_app.py](tools/scaffold_app.py) — Create minimal app skeleton
 
@@ -105,15 +105,10 @@ See [docs/File-Structure.md](docs/File-Structure.md) for the current repository 
 
 - Use two repos:
   - Framework template (this repo: PromptPilot)
-  - Product/app repo (e.g., Emotion Wheel), with this repo as `framework/` submodule
+  - Product/app repo, with this repo embedded as ramework/ via git subtree
 - When ready, turn this repo into a template and create new projects from it.
 
 ## Phase Plan
 
 - Phase 1: finalize this minimal doc set and conventions
 - Phase 2: apply the framework while building a sample app, iterating both docs and product as we go
-
-## Phase Plan
-
-- Phase 1: finalize this minimal doc set and conventions
-- Phase 2: apply it while building the Emotion Wheel sample app, iterating both docs and product as we go

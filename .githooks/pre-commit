@@ -1,0 +1,12 @@
+#!/usr/bin/env sh
+# PromptPilot pre-commit: enforce in-doc markdown link hygiene
+
+# Use repo-local Python to run the audit; fall back to 'python'
+PY=${PYTHON:-python}
+$PY tools/ref_link_audit.py
+STATUS=$?
+if [ $STATUS -ne 0 ]; then
+  echo "Pre-commit failed: fix unlinked .md references (see above)." 1>&2
+  exit $STATUS
+fi
+exit 0

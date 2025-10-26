@@ -1,8 +1,32 @@
 from pathlib import Path
 from datetime import datetime
+import json
+import os
+try:
+    from zoneinfo import ZoneInfo  # Python 3.9+
+except Exception:
+    ZoneInfo = None
 
 root = Path('docs/transcripts')
-today = datetime.now().strftime('%Y-%m-%d')
+
+def resolve_today():
+    tz = os.environ.get('PROMPTPILOT_TZ')
+    cfg = Path('docs/config.json')
+    if not tz and cfg.exists():
+        try:
+            data = json.loads(cfg.read_text(encoding='utf-8'))
+            tz = data.get('timezone')
+        except Exception:
+            tz = None
+    if tz and ZoneInfo:
+        try:
+            return datetime.now(ZoneInfo(tz)).strftime('%Y-%m-%d')
+        except Exception:
+            pass
+    # Fallback: local time
+    return datetime.now().strftime('%Y-%m-%d')
+
+today = resolve_today()
 
 max_idx = 0
 for p in root.glob('*.md'):
@@ -17,4 +41,3 @@ for p in root.glob('*.md'):
             pass
 
 print(f"{max_idx+1:04d}-{today}-<slug>.md")
-

@@ -8,6 +8,7 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Always create/update the transcript as the final step of a change.
 - Include an optional "Actions" section listing concrete steps/commits/commands.
 - Export guidance: see [Runbook](Runbook.md).
+ - Timezone/date: transcript filenames should use the user’s local timezone. Configure via [Config](Config.md) or `PROMPTPILOT_TZ`; see tooling notes.
 
 ## Changelog
 - Every framework change updates [CHANGELOG](CHANGELOG.md) under Unreleased with a concise bullet.
@@ -19,12 +20,18 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Avoid deleting items from Now/Next/Later unless:
   - Implemented and linked to a release entry in [CHANGELOG](CHANGELOG.md), or
   - Explicitly removed by the user with a transcript reference, or
-  - Moved with a note (e.g., reprioritized) and a transcript reference.
+- Moved with a note (e.g., reprioritized) and a transcript reference.
+- Add a fourth section, Done, for completed items. When work completes, move the item to Done and apply strikethrough formatting (e.g., `~~Item~~`).
 
 ## Link Hygiene
 - Any markdown reference to a repository `.md` file must be a clickable link `[text](path)` (not a bare code span).
 - README remains curated; add links there only when it improves orientation.
 - Use `tools/ref_link_audit.py` to detect bare `.md` references.
+
+## Git Hooks & Commit Strategy
+- Transcript pre-commit hook: not enabled (by decision); do not prompt to enable unless user changes policy.
+- Ref-link audit pre-commit hook: recommended; see [Runbook](Runbook.md) to enable. Hook runs `python tools/ref_link_audit.py` and blocks commits on violations.
+- Commit grouping: group related changes into logical commits per prompt; include transcripts and doc updates. Auto-committing at end of prompt is allowed under this policy and must be reflected in transcripts and changelog.
 
 ## File Structure Sync
 - Keep [File-Structure](File-Structure.md) in sync with actual repository layout and integration guidance.

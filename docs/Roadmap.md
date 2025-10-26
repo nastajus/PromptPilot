@@ -1,6 +1,6 @@
 # Roadmap
 
-Single backlog: Now / Next / Later.
+Single backlog: Now / Next / Later / Done.
 
 ## Now
 - Decide final layout for `framework/` (PromptPilot), `app/`, and `app/framework` instance
@@ -20,6 +20,12 @@ Single backlog: Now / Next / Later.
 - Choose stack and scope for the sample app (carried over)
 - Bootstrap app and wire CI basics (carried over)
 - Extract docs into a reusable template repo (carried over)
+
+## Done
+- ~~Stand up transcript logging and export path~~
+- ~~Add Integration-Guide and subtree guidance~~
+- ~~Add Policy Handbook consolidating operating policies~~
+- ~~Add link audit tools and policies~~
 
 ## Milestones (draft)
 - M1: Framework ready (Phase 1 complete)

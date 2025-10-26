@@ -33,6 +33,7 @@
   - Explicitly removed by the user with a transcript reference, or
   - Moved between sections with a note stating the reason (e.g., reprioritized) and a transcript reference.
 - When unsure, move to Later with a short note instead of deleting.
+ - Completed items should be moved to the Done section and rendered with strikethrough formatting (e.g., `~~Item~~`).
 
 ## Link Hygiene Policy
 - Any markdown reference to another `.md` file inside repository docs must be a clickable link (use `[text](path)`), not a bare code span.

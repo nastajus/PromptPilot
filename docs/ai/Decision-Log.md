@@ -18,3 +18,4 @@ Entries
 - 2025-10-25 — Integration: Prefer git subtree over submodule; impact: simpler consumer flows; follow-up: add Integration-Guide and update README
 - 2025-10-25 — Policy: Auto-detect framework changes as refactor(fw) and enforce transcript auto-logging; impact: better traceability; follow-up: update playbooks and agent contract
 - 2025-10-25 — Policy: Introduce mini-ADR auto-capture for PromptPilot; impact: consistent architectural history; follow-up: implement rules and checklist per Policy Handbook
+- 2025-10-26 — Policy: Enable pre-commit ref-link audit hook; keep transcript hook disabled; encode commit strategy in Policy Handbook; impact: more predictable behavior and reviewability
