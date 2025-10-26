@@ -74,6 +74,7 @@ If you prefer submodules, see `docs/Integration-Guide.md` for commands. Subtrees
 - [docs/Integration-Guide.md](docs/Integration-Guide.md) — Subtree/submodule integration
 - [docs/Upgrades.md](docs/Upgrades.md) — Upgrading PromptPilot instances
 - [docs/File-Structure.md](docs/File-Structure.md) — Source and instance layouts; sync policy
+- [docs/Policy-Handbook.md](docs/Policy-Handbook.md) — Single home for operating policies
 - [docs/transcripts/](docs/transcripts) — Logged exchanges; optional DOCX export
 - [docs/templates/](docs/templates) — Prompt templates for Feature/Bug
 - [tools/export_transcripts.py](tools/export_transcripts.py) — Optional transcript → DOCX exporter

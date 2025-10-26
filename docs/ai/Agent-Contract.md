@@ -38,7 +38,7 @@ When deciding how to act or interpret a prompt, follow this order:
 2) AGENTS.md files in-scope (if present)
 3) [Working-Agreements](../Working-Agreements.md)
 4) [Playbooks](Playbooks.md) and this Agent-Contract
-5) Repo structure and docs (e.g., [Integration-Guide](../Integration-Guide.md), [Upgrades](../Upgrades.md), [README](../../README.md))
+5) Repo structure and docs (e.g., [Policy Handbook](../Policy-Handbook.md), [Integration-Guide](../Integration-Guide.md), [Upgrades](../Upgrades.md), [README](../../README.md))
 6) Recent transcript context for the same thread
 If conflicts arise, ask for clarification.
 
@@ -52,3 +52,4 @@ Synchronization Policy
 ## Changelog Policy
 - Any PromptPilot change (docs/playbooks/guardrails/tools or behavior) must update [CHANGELOG](../CHANGELOG.md) under Unreleased.
 - Framework refactors use conventional commits `refactor(fw):` and add an entry to [Decision-Log](Decision-Log.md) with today’s date.
+- See [Policy Handbook](../Policy-Handbook.md) for operating rules (transcripts, roadmap, link hygiene, file-structure sync, integration & upgrades).
