@@ -13,10 +13,10 @@ pip install python-docx
 python tools/export_transcripts.py docs/transcripts out/transcripts-docx
 ```
 
-Each transcript file should alternate `User:` / `Assistant:` blocks.
+Each transcript file should alternate `USER:` / `ASSISTANT:` blocks.
 
 ## Link Audit
-Check that all `docs/*.md` files (excluding transcripts) are linked from `README.md`:
+Check that all `docs/*.md` files (excluding transcripts) are linked from [README](../README.md):
 
 ```
 python tools/link_audit.py

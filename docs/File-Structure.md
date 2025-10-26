@@ -58,5 +58,4 @@ Notes
 
 ## Sync Policy
 - Any structural change to directories or key files in PromptPilot must update this document in the same commit.
-- Integration changes (subtree workflows, upgrade steps) must also be reflected here and in `docs/Integration-Guide.md`.
-
+- Integration changes (subtree workflows, upgrade steps) must also be reflected here and in [Integration-Guide](Integration-Guide.md).
