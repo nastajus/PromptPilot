@@ -37,10 +37,17 @@ When deciding how to act or interpret a prompt, follow this order:
 1) The explicit current user prompt
 2) AGENTS.md files in-scope (if present)
 3) [docs/Working-Agreements.md](../Working-Agreements.md)
-4) [docs/ai/Playbooks.md](Playbooks.md) and [docs/ai/Agent-Contract.md](Agent-Contract.md)
-5) Repo structure and docs (e.g., [docs/Integration-Guide.md](../Integration-Guide.md), [docs/Upgrades.md](../Upgrades.md))
+4) [docs/ai/Playbooks.md](Playbooks.md) and this Agent-Contract
+5) Repo structure and docs (e.g., [docs/Integration-Guide.md](../Integration-Guide.md), [docs/Upgrades.md](../Upgrades.md), [README.md](../../README.md))
 6) Recent transcript context for the same thread
 If conflicts arise, ask for clarification.
+
+Notes
+- Always ask if ambiguity remains.
+- Prefer the smallest coherent change that satisfies the prompt.
+
+Synchronization Policy
+- The Instruction Sources & Precedence section must be mirrored in [README.md](../../README.md) to ease discovery. Any change here requires updating the README copy in the same commit.
 
 ## Changelog Policy
 - Any PromptPilot change (docs/playbooks/guardrails/tools or behavior) must update [docs/CHANGELOG.md](../CHANGELOG.md) under Unreleased.

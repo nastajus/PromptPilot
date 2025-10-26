@@ -7,7 +7,7 @@
 - All major changes get a `docs/CHANGELOG.md` entry when released.
 
 ## Areas & Shorthand
-- Two areas when used as submodule: `framework/` (this repo) and the application repo.
+- Two areas when embedded in an app (via subtree or submodule): `framework/` (this repo) and the application repo.
 - Prompt prefixes:
   - `[fw]` → framework changes
   - `[app]` → application changes

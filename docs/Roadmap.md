@@ -3,15 +3,16 @@
 Single backlog: Now / Next / Later.
 
 ## Now
-- Finalize minimal docs and playbooks
-- Stand up transcript logging and export path
+- Decide final layout for `framework/` (PromptPilot), `app/`, and `app/framework` instance
+- Confirm git strategy: subtree for `framework/` and instance; define reference/tag policy
+- Define and document upgrade path from root framework → app instance
 
 ## Next
-- Choose stack and scope for the sample app
-- Bootstrap app and wire CI basics
+- Bootstrap sample app scaffold (hello world) and add PromptPilot via subtree
+- Draft migration checklist templates for upgrades
 
 ## Later
-- Extract docs into a reusable template repo
+- Promote PromptPilot to a reusable template
 - Add optional automation (pre-commit hooks, transcript indexer)
 
 ## Milestones (draft)

@@ -4,9 +4,10 @@ This guide covers upgrading an app’s `app/framework/` instance from PromptPilo
 
 ## Options
 
-1) Submodule (recommended)
-- Pin `app/framework/` as a submodule to a tagged PromptPilot release.
-- To upgrade: bump the submodule to a newer tag, review the changelog, resolve conflicts, test.
+1) Subtree (recommended)
+- Add `promptpilot` remote to the app repo if not present: `git remote add promptpilot <framework-repo-url>`
+- Pin `app/framework/` as a subtree to a tagged PromptPilot release.
+- To upgrade later: `git subtree pull --prefix app/framework promptpilot vX.Y.Z --squash`, review the changelog, resolve conflicts, test.
 
 2) Vendored Copy (with tooling)
 - Copy selected framework files into `app/framework/`.
@@ -19,7 +20,7 @@ Trigger: `[app] upgrade: app/framework <- promptpilot@vX.Y.Z`
 Steps
 1) Dry-run: generate a diff/migration report (no files changed)
 2) Review: read `docs/CHANGELOG.md` for breaking changes; check `docs/Architecture.md` mini-ADRs
-3) Apply: perform the sync (or submodule tag bump)
+3) Apply: perform the sync (or subtree pull to the target tag)
 4) Migrate: follow the auto-generated checklist (if any)
 5) Test: run build/tests; verify app behavior
 6) Commit: conventional commit with area tags, e.g. `chore(app): upgrade framework to vX.Y.Z`
@@ -37,4 +38,3 @@ Excluded by default: `docs/transcripts/`, `docs/CHANGELOG.md` (app has its own),
 - Target: `app/framework/` path
 - Modes: `--dry-run` (report only) and `--apply`
 - Ignore patterns via a built-in list and optional `.promptpilotignore`
-

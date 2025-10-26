@@ -71,7 +71,6 @@ If you prefer submodules, see `docs/Integration-Guide.md` for commands. Subtrees
 - [docs/ai/Prompting-Guide.md](docs/ai/Prompting-Guide.md) — Prompt format + tags
 - [docs/ai/Playbooks.md](docs/ai/Playbooks.md) — Feature/refactor/bug/docs workflows
 - [docs/ai/Decision-Log.md](docs/ai/Decision-Log.md) — AI-related decisions not covered by ADRs
-- [docs/ai/Sources.md](docs/ai/Sources.md) — Instruction sources and precedence
 - [docs/Integration-Guide.md](docs/Integration-Guide.md) — Subtree/submodule integration
 - [docs/Upgrades.md](docs/Upgrades.md) — Upgrading PromptPilot instances
 - [docs/transcripts/](docs/transcripts) — Logged exchanges; optional DOCX export
@@ -79,6 +78,22 @@ If you prefer submodules, see `docs/Integration-Guide.md` for commands. Subtrees
 - [tools/export_transcripts.py](tools/export_transcripts.py) — Optional transcript → DOCX exporter
 - [tools/sync_instance.py](tools/sync_instance.py) — Sync vendored instance in app/framework
 - [tools/scaffold_app.py](tools/scaffold_app.py) — Create minimal app skeleton
+
+## Instruction Sources & Precedence
+
+When deciding how to act or interpret a prompt, PromptPilot follows this order:
+1) The explicit current user prompt
+2) AGENTS.md files in-scope (if present)
+3) [docs/Working-Agreements.md](docs/Working-Agreements.md)
+4) [docs/ai/Playbooks.md](docs/ai/Playbooks.md) and [docs/ai/Agent-Contract.md](docs/ai/Agent-Contract.md)
+5) Repo structure and docs (e.g., [docs/Integration-Guide.md](docs/Integration-Guide.md), [docs/Upgrades.md](docs/Upgrades.md))
+6) Recent transcript context for the same thread
+
+Notes
+- Always ask if ambiguity remains.
+- Prefer the smallest coherent change that satisfies the prompt.
+
+Synchronization Policy: This section mirrors the canonical section in [docs/ai/Agent-Contract.md](docs/ai/Agent-Contract.md). Any change to one must update the other in the same commit.
 
 ## Repos Strategy
 

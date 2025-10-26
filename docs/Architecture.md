@@ -19,3 +19,9 @@ Status: Accepted
 Context: Avoid duplication between issues/boards and docs.
 Decision: Use `docs/Roadmap.md` for Now/Next/Later.
 Consequences: Lightweight planning, easy review.
+
+### ADR-003: Consolidate Instruction Sources
+Status: Accepted
+Context: Duplicate content existed between `docs/ai/Sources.md` and Agent-Contract.
+Decision: Canonicalize Instruction Sources & Precedence in Agent-Contract and mirror in README; remove separate Sources doc.
+Consequences: Reduced duplication; one source of behavioral truth.
