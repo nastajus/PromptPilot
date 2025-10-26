@@ -12,6 +12,10 @@ A compact, practical framework to collaborate with an AI coding agent from incep
   - PromptPilot source (root framework under active development), and
   - The app instance (`app/framework`) that can include user/vendor overrides while tracking PromptPilot updates
 
+## Dual Intent
+- PromptPilot: governs, filters, and guides prompting behaviors, enforcing consistent process, policy, and traceability.
+- Consumer App(s): any software project created under PromptPilot’s guidance (UI/CLI/services, etc.); PromptPilot aims to keep creation well‑controlled and repeatable regardless of stack.
+
 ## Non-Goals
 - Heavyweight governance or complex tooling
 - Recreating enterprise-scale process artifacts

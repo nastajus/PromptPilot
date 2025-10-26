@@ -34,3 +34,23 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Prefer git subtree for embedding PromptPilot; see [Integration-Guide](Integration-Guide.md).
 - Manage instance upgrades with [Upgrades](Upgrades.md); follow gated flow and migration checklist.
 
+## Mini-ADR Auto-Capture (PromptPilot)
+Purpose: PromptPilot is an evolving epistemic system; structural/process changes should be captured as mini-ADRs automatically to preserve design intent.
+
+Triggers (create a mini-ADR in [Architecture](Architecture.md))
+- Structural change to PromptPilot docs: add/remove/rename/move of files or major sections.
+- Policy/process change affecting behavior: updates to [Agent-Contract](ai/Agent-Contract.md), [Playbooks](ai/Playbooks.md), [Working-Agreements](Working-Agreements.md), [Integration-Guide](Integration-Guide.md), [Upgrades](Upgrades.md), or [File-Structure](File-Structure.md).
+- New or redefined precedence/routing rules, logging/transcripts rules, or upgrade gates.
+
+Non-triggers (no ADR required)
+- Pure copyedits, typo/link fixes, or formatting-only changes not affecting meaning.
+- Transcript-only updates.
+
+Checklist (per prompt)
+1) Did we change any of the trigger docs or structure? If yes, add a mini-ADR entry with Context, Decision, Consequences.
+2) Add a brief Decision-Log entry if the change is an AI-process/policy decision tied to a specific prompt/date.
+3) Update [CHANGELOG](CHANGELOG.md) (Unreleased) with a concise bullet.
+
+Decision-Log vs. Mini-ADR
+- Mini-ADR (Architecture): persistent design choices about structure, rules, or flows that shape future behavior.
+- Decision-Log (ai/Decision-Log): dated, prompt-scoped rationale for AI-specific decisions, experiments, or interim policies; may reference the corresponding ADR.

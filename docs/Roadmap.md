@@ -8,6 +8,7 @@ Single backlog: Now / Next / Later.
 - Define and document upgrade path from root framework → app instance
 
 ## Next
+- Design and implement automatic mini-ADR rules for PromptPilot changes
 - Bootstrap sample app scaffold (hello world) and add PromptPilot via subtree
 - Draft migration checklist templates for upgrades
 

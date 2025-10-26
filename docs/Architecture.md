@@ -33,3 +33,9 @@ Decision: Adopt a single [Policy Handbook](Policy-Handbook.md) as the operationa
 - Option B: Fold all policies into Agent-Contract (single authoritative contract)
 - Option C: Split by type (Contract, Working-Agreements, Integration/Upgrades) with cross-links
 Consequences: Clear single place for operating rules; Agent-Contract remains a concise behavioral contract with precedence.
+
+### ADR-005: Automatic Mini-ADR Thresholds (PromptPilot)
+Status: Accepted
+Context: PromptPilot is an evolving epistemic system; document structure and rules change frequently.
+Decision: Establish mini-ADR auto-capture triggers and checklist (see [Policy Handbook](Policy-Handbook.md#mini-adr-auto-capture-promptpilot)).
+Consequences: Reduced cognitive overhead; consistent capture of meaningful changes; improved traceability.

@@ -10,10 +10,11 @@
 - Update only the docs relevant to the prompt per routing table below.
 - Explain planned actions briefly before multi-command changes.
 - Record non-obvious choices in Decision-Log or mini-ADR.
- - Respect area targeting:
-   - If prompt begins with `[fw]`, operate only in the framework (or ask before touching app).
-   - If prompt begins with `[app]`, operate only in the app repo (or ask before touching framework).
- - If no prefix, infer from referenced paths/keywords; ask when ambiguous.
+- Respect area targeting:
+  - If prompt begins with `[fw]`, operate only in the framework (or ask before touching app).
+  - If prompt begins with `[app]`, operate only in the app repo (or ask before touching framework).
+  - If no prefix, infer from referenced paths/keywords; ask when ambiguous.
+ - Before finalizing, evaluate [Mini-ADR Auto-Capture](../Policy-Handbook.md#mini-adr-auto-capture-promptpilot) triggers and create a mini-ADR entry when criteria match.
 
 ## Doc Routing Table
 - Feature/Enhancement: Roadmap (status), Architecture (if design changes), Playbook outcome, Transcript, Changelog on release
