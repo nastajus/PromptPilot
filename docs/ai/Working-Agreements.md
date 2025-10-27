@@ -3,8 +3,8 @@
 ## Process
 - Prompts are primary input. Agent follows playbooks and updates docs accordingly.
 - For multi-step work, agent posts a short plan and updates it as steps complete.
-- Decisions go into [Architecture](Architecture.md) (mini-ADRs) or [Decision-Log](ai/Decision-Log.md) if AI-specific.
-- All major changes get a [CHANGELOG](CHANGELOG.md) entry when released.
+- Decisions go into [Architecture](Architecture.md) (mini-ADRs) or [Decision-Log](Decision-Log.md) if AI-specific.
+- All major changes get a [CHANGELOG](../CHANGELOG.md) entry when released.
 
 ## Areas & Shorthand
 - Two areas when embedded in an app (via subtree or submodule): `framework/` (this repo) and the application repo.
@@ -22,7 +22,7 @@
 - Small, frequent PRs mapped to a single prompt when possible.
 
 ## Releases
-- Tag releases and update [CHANGELOG](CHANGELOG.md) under a version heading.
+- Tag releases and update [CHANGELOG](../CHANGELOG.md) under a version heading.
 
 ## Commits
 - Conventional commits with area tags, e.g. `feat(fw):`, `fix(app):`, `docs(fw):`.
@@ -42,7 +42,7 @@
 - Use `tools/ref_link_audit.py` to report bare `.md` references inside docs, and `tools/link_audit.py` to ensure curated files are linked where intended.
 
 ## File Structure Sync
-- Keep [File-Structure](File-Structure.md) in sync with the actual repository layout and integration guidance.
+- Keep [File-Structure](../File-Structure.md) in sync with the actual repository layout and integration guidance.
 - Any structural change to directories or key files must update that document in the same commit.
 
 ## Document Routing (summary)

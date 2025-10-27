@@ -19,7 +19,7 @@ Trigger: `[app] upgrade: app/framework <- promptpilot@vX.Y.Z`
 
 Steps
 1) Dry-run: generate a diff/migration report (no files changed)
-2) Review: read [CHANGELOG](CHANGELOG.md) for breaking changes; check [Architecture](Architecture.md) mini-ADRs
+2) Review: read [CHANGELOG](../CHANGELOG.md) for breaking changes; check [Architecture](Architecture.md) mini-ADRs
 3) Apply: perform the sync (or subtree pull to the target tag)
 4) Migrate: follow the auto-generated checklist (if any)
 5) Test: run build/tests; verify app behavior
@@ -29,7 +29,7 @@ Steps
 
 Included by default: `docs/ai/`, [Working-Agreements](Working-Agreements.md), [Runbook](Runbook.md), tooling under `tools/`.
 
-Excluded by default: `docs/transcripts/`, [CHANGELOG](CHANGELOG.md) (app has its own), [Roadmap](Roadmap.md) (app’s roadmap), any app-specific overrides.
+Excluded by default: `docs/transcripts/`, [CHANGELOG](../CHANGELOG.md) (app has its own), [Roadmap](../Roadmap.md) (app’s roadmap), any app-specific overrides.
 
 ## Tooling
 

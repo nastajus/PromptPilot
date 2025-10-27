@@ -7,7 +7,7 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Per-prompt files: `NNNN-YYYY-MM-DD-slug.md` using today’s date and the next index.
 - Always create/update the transcript as the final step of a change.
 - Include an optional "Actions" section listing concrete steps/commits/commands.
-- Export guidance: see [Runbook](Runbook.md).
+ - Export guidance: see [Runbook](Runbook.md).
  - Timezone/date: transcript filenames should use the user’s local timezone. Configure via [Config](Config.md) or `PROMPTPILOT_TZ`; see tooling notes.
 
 ## Changelog
@@ -22,11 +22,17 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
   - Explicitly removed by the user with a transcript reference, or
 - Moved with a note (e.g., reprioritized) and a transcript reference.
 - Add a fourth section, Done, for completed items. When work completes, move the item to Done and apply strikethrough formatting (e.g., `~~Item~~`).
+- Done entries must include the completion date in parentheses, e.g., `~~Item~~ (2025-10-26)`.
+- Every roadmap item (Now/Next/Later/Done) should include a source link to the originating transcript: `[src: transcripts/NNNN-YYYY-MM-DD-slug.md]`.
 
 ## Link Hygiene
 - Any markdown reference to a repository `.md` file must be a clickable link `[text](path)` (not a bare code span).
 - README remains curated; add links there only when it improves orientation.
 - Use `tools/ref_link_audit.py` to detect bare `.md` references.
+
+## Roadmap Tooling
+- Use `tools/roadmap_done_date.py` to append missing completion dates in Done items.
+- Use `tools/roadmap_validate_sources.py` to verify each item includes a transcript source link.
 
 ## Git Hooks & Commit Strategy
 - Transcript pre-commit hook: not enabled (by decision); do not prompt to enable unless user changes policy.
@@ -38,7 +44,7 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Update it in the same commit as any structural change.
 
 ## Integration & Upgrades
-- Prefer git subtree for embedding PromptPilot; see [Integration-Guide](Integration-Guide.md).
+- Prefer git subtree for embedding PromptPilot; see [Integration-Guide](../Integration-Guide.md).
 - Manage instance upgrades with [Upgrades](Upgrades.md); follow gated flow and migration checklist.
 
 ## Mini-ADR Auto-Capture (PromptPilot)
@@ -46,7 +52,7 @@ Purpose: PromptPilot is an evolving epistemic system; structural/process changes
 
 Triggers (create a mini-ADR in [Architecture](Architecture.md))
 - Structural change to PromptPilot docs: add/remove/rename/move of files or major sections.
-- Policy/process change affecting behavior: updates to [Agent-Contract](ai/Agent-Contract.md), [Playbooks](ai/Playbooks.md), [Working-Agreements](Working-Agreements.md), [Integration-Guide](Integration-Guide.md), [Upgrades](Upgrades.md), or [File-Structure](File-Structure.md).
+- Policy/process change affecting behavior: updates to [Agent-Contract](Agent-Contract.md), [Playbooks](Playbooks.md), [Working-Agreements](Working-Agreements.md), [Integration-Guide](../Integration-Guide.md), [Upgrades](Upgrades.md), or [File-Structure](../File-Structure.md).
 - New or redefined precedence/routing rules, logging/transcripts rules, or upgrade gates.
 
 Non-triggers (no ADR required)

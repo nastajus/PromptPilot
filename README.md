@@ -63,18 +63,18 @@ If you prefer submodules, see docs/Integration-Guide.md for commands. Subtrees a
 
 - [docs/Overview.md](docs/Overview.md) — Vision, goals, non-goals, success metrics
 - [docs/Roadmap.md](docs/Roadmap.md) — Single backlog and milestones
-- [docs/Architecture.md](docs/Architecture.md) — High-level design + mini-ADR sections
-- [docs/Working-Agreements.md](docs/Working-Agreements.md) — Process, branching, release cadence
-- [docs/Runbook.md](docs/Runbook.md) — How to run, build, test, export transcripts
+- [docs/ai/Architecture.md](docs/ai/Architecture.md) — High-level design + mini-ADR sections
+- [docs/ai/Working-Agreements.md](docs/ai/Working-Agreements.md) — Process, branching, release cadence
+- [docs/ai/Runbook.md](docs/ai/Runbook.md) — How to run, build, test, export transcripts
 - [docs/CHANGELOG.md](docs/CHANGELOG.md) — Releases (Keep a Changelog format)
 - [docs/ai/Agent-Contract.md](docs/ai/Agent-Contract.md) — Agent scope, guardrails, doc routing table
 - [docs/ai/Prompting-Guide.md](docs/ai/Prompting-Guide.md) — Prompt format + tags
 - [docs/ai/Playbooks.md](docs/ai/Playbooks.md) — Feature/refactor/bug/docs workflows
 - [docs/ai/Decision-Log.md](docs/ai/Decision-Log.md) — AI-related decisions not covered by ADRs
 - [docs/Integration-Guide.md](docs/Integration-Guide.md) — Subtree/submodule integration
-- [docs/Upgrades.md](docs/Upgrades.md) — Upgrading PromptPilot instances
 - [docs/File-Structure.md](docs/File-Structure.md) — Source and instance layouts; sync policy
-- [docs/Policy-Handbook.md](docs/Policy-Handbook.md) — Single home for operating policies
+- [docs/ai/Upgrades.md](docs/ai/Upgrades.md) — Upgrading PromptPilot instances
+- [docs/ai/Policy-Handbook.md](docs/ai/Policy-Handbook.md) — Single home for operating policies
 - [docs/transcripts/](docs/transcripts) — Logged exchanges; optional DOCX export
 - [docs/templates/](docs/templates) — Prompt templates for Feature/Bug
 - [tools/export_transcripts.py](tools/export_transcripts.py) — Optional transcript to DOCX exporter
@@ -86,7 +86,7 @@ If you prefer submodules, see docs/Integration-Guide.md for commands. Subtrees a
 When deciding how to act or interpret a prompt, PromptPilot follows this order:
 1) The explicit current user prompt
 2) AGENTS.md files in-scope (if present)
-3) [docs/Working-Agreements.md](docs/Working-Agreements.md)
+3) [docs/ai/Working-Agreements.md](docs/ai/Working-Agreements.md)
 4) [docs/ai/Playbooks.md](docs/ai/Playbooks.md) and [docs/ai/Agent-Contract.md](docs/ai/Agent-Contract.md)
 5) Repo structure and docs (e.g., [docs/Integration-Guide.md](docs/Integration-Guide.md), [docs/Upgrades.md](docs/Upgrades.md))
 6) Recent transcript context for the same thread

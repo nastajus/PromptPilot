@@ -1,11 +1,12 @@
 # Project Overview
 
 ## Vision
-A compact, practical framework to collaborate with an AI coding agent from inception to release and maintenance, minimizing manual coding while keeping decisions traceable and process light.
+PromptPilot is a compact, practical framework assisting software development as a well‑behaved companion: collaborate with an AI coding agent from inception to release and maintenance, minimizing manual coding while keeping decisions traceable and process light.
 
 ## Goals
+- Rigorously define AI behavior so outcomes are reliable and auditable
 - Minimize document surface area yet remain complete enough for real delivery
-- Make agent actions predictable via clear playbooks and guardrails
+- Compress AI governance into the smallest effective surface that still enables productive software development
 - Log prompts/decisions for traceability and learning
 - Be stack-agnostic and reusable as a template
 - Rigorously define and maintain file system layout for:
@@ -21,11 +22,18 @@ A compact, practical framework to collaborate with an AI coding agent from incep
 - Recreating enterprise-scale process artifacts
 
 ## Success Metrics (initial)
-- Time from prompt → merged change
-- Prompt-to-change predictability (agent follows playbooks)
-- Decision traceability (prompt → decision → commit → changelog)
-- Ease of reuse (turn into template; low edits needed)
+- Governance footprint: number of policy docs and average edits per change (lower is better without losing clarity)
+- Policy adherence rate: percentage of changes that pass playbook/contract checks without rework
+- Traceability completeness: prompt → ADR/Decision → commit(s) → changelog → roadmap link
+- ADR latency: time from impactful change to mini‑ADR capture
+- Upgrade lead time: time to propagate a framework change to an app instance
+- User effort: average prompts per completed change (optimize for fewer, clearer prompts)
 
 ## Scope
 - Phase 1: finalize docs + process
-- Phase 2: build a sample application using this framework
+- Phase 2: reliable PromptPilot instance update process (subtree flows, gating, migration)
+- Phase 3: build a sample application using this framework
+
+Phases 2 and 3 overlap: prioritize establishing a stable upgrade path (Phase 2) while beginning feasibility work on the sample application (Phase 3). Options:
+- Sequential‑first: complete upgrade flow end‑to‑end before broader app work.
+- Parallel‑light: stabilize core upgrade steps, then proceed with app MVP while refining less‑critical upgrade edges.

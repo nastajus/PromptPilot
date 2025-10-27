@@ -11,17 +11,19 @@ promptpilot/
   docs/
     Overview.md
     Roadmap.md
-    Architecture.md
-    Working-Agreements.md
-    Runbook.md
     CHANGELOG.md
-    Changelog-Policy.md
     Integration-Guide.md
-    Upgrades.md
+    File-Structure.md
     ai/
       Agent-Contract.md
       Playbooks.md
       Decision-Log.md
+      Architecture.md
+      Working-Agreements.md
+      Runbook.md
+      Upgrades.md
+      Policy-Handbook.md
+      Config.md
     templates/
       Feature.md
       Bug.md

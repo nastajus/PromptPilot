@@ -4,8 +4,8 @@ These flows define how changes proceed and which docs are touched.
 
 ## Feature / Enhancement
 1) Clarify acceptance and constraints.
-2) Update [Roadmap](../Roadmap.md) (Now/Next/Later).
-3) If design changes, add mini-ADR in [Architecture](../Architecture.md).
+2) Update [Roadmap](../Roadmap.md) (Now/Next/Later/Done).
+3) If design changes, add mini-ADR in [Architecture](Architecture.md).
 4) Implement change.
 5) Update [CHANGELOG](../CHANGELOG.md) (Unreleased); move to version on release.
 6) Log prompt + response in `docs/transcripts/`.
