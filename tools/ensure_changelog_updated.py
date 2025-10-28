@@ -14,9 +14,23 @@ def main():
         print('CHANGELOG check: docs/CHANGELOG.md not staged but governance docs changed.', file=sys.stderr)
         sys.exit(1)
     # Basic concision check: added lines under [Unreleased] should be bullets <= 140 chars
-    # Leave strict parsing to future improvements
+    try:
+        import pathlib
+        cl = pathlib.Path('docs/CHANGELOG.md').read_text(encoding='utf-8').splitlines()
+        in_unrel = False
+        for line in cl:
+            if line.startswith('## [Unreleased]'):
+                in_unrel = True
+                continue
+            if in_unrel and line.startswith('## ['):
+                break
+            if in_unrel and line.strip().startswith('-'):
+                if len(line) > 160:
+                    print('CHANGELOG bullet too long (>140 chars recommended):', line[:80] + '...', file=sys.stderr)
+                    # do not hard fail yet; warn only
+    except Exception:
+        pass
     return
 
 if __name__ == '__main__':
     main()
-

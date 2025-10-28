@@ -17,6 +17,12 @@ PromptPilot is a compact, practical framework assisting software development as 
 - PromptPilot: governs, filters, and guides prompting behaviors, enforcing consistent process, policy, and traceability.
 - Consumer App(s): any software project created under PromptPilot’s guidance (UI/CLI/services, etc.); PromptPilot aims to keep creation well‑controlled and repeatable regardless of stack.
 
+## Orientation
+- What PromptPilot governs: AI behavior, process flow, and decision traceability via a lean set of controls.
+- What it does not: prescribe stack or app architecture; those live in the app and use familiar ADRs.
+- Records: PromptPilot keeps PAPR (Prompt Architecture Process Records); apps keep ADRs.
+- How to change behavior: edit policy docs under `docs/ai` (contract, playbooks, handbook); changes are logged and linked.
+
 ## Non-Goals
 - Heavyweight governance or complex tooling
 - Recreating enterprise-scale process artifacts
