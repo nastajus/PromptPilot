@@ -3,7 +3,14 @@
 
 # Use repo-local Python to run the audit; fall back to 'python'
 PY=${PYTHON:-python}
+# sanitize markdown weird chars
+$PY tools/sanitize_md.py
+# roadmap validations
+$PY tools/roadmap_validate_sources.py || exit $?
+# in-doc link audit
 $PY tools/ref_link_audit.py
+# changelog enforcement
+$PY tools/ensure_changelog_updated.py || exit $?
 STATUS=$?
 if [ $STATUS -ne 0 ]; then
   echo "Pre-commit failed: fix unlinked .md references (see above)." 1>&2

@@ -14,7 +14,7 @@
 - Auto-inference: If the prompt references `framework/` paths, guardrails, playbooks, or agent docs, assume framework. If it references app files/features, assume app. If ambiguous, ask.
 
 ## Change Classification
-- Any prompt that alters PromptPilot’s structure, docs, playbooks, guardrails, or tools is a refactor of the framework.
+- Any prompt that alters PromptPilot's structure, docs, playbooks, guardrails, or tools is a refactor of the framework.
 - Record as `refactor(fw): ...` and add a Decision-Log entry when a notable policy/flow changes.
 
 ## Branching & PRs (suggested)

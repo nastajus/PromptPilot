@@ -1,31 +1,33 @@
-# Playbooks
+﻿# Playbooks
 
 These flows define how changes proceed and which docs are touched.
 
 ## Feature / Enhancement
 1) Clarify acceptance and constraints.
 2) Update [Roadmap](../Roadmap.md) (Now/Next/Later/Done).
-3) If design changes, add mini-ADR in [Architecture](Architecture.md).
+3) If design changes, add mini-PADR in [Architecture](Architecture.md).
 4) Implement change.
 5) Update [CHANGELOG](../CHANGELOG.md) (Unreleased); move to version on release.
 6) Log prompt + response in `docs/transcripts/`.
-7) Evaluate [Mini-ADR Auto-Capture](../Policy-Handbook.md#mini-adr-auto-capture-promptpilot); add mini-ADR and Decision-Log entry if applicable.
+7) Evaluate [Mini-PADR Auto-Capture](Policy-Handbook.md)#mini-padr-auto-capture-promptpilot); add mini-PADR and Decision-Log entry if applicable.
 
 ## Bug Fix
 1) Capture repro, expected vs actual in transcript.
 2) Identify root cause; record in [Decision-Log](Decision-Log.md).
 3) Implement fix + minimal tests if applicable.
 4) Update [CHANGELOG](../CHANGELOG.md) (Unreleased); move to version on release.
-5) Evaluate [Mini-ADR Auto-Capture](../Policy-Handbook.md#mini-adr-auto-capture-promptpilot) for framework-impacting flow/rule changes.
+5) Evaluate [Mini-PADR Auto-Capture](Policy-Handbook.md)#mini-padr-auto-capture-promptpilot) for framework-impacting flow/rule changes.
 
 ## Refactor
 1) Define motivation and scope in transcript.
-2) Note structural decisions in [Architecture](../Architecture.md) if applicable.
+2) Note structural decisions in [Architecture](Architecture.md) if applicable.
 3) Implement in small, safe steps.
-4) If refactor targets PromptPilot (framework rules/docs/tools), classify as `refactor(fw)` and add an entry in [Decision-Log](Decision-Log.md) with today’s date.
+4) If refactor targets PromptPilot (framework rules/docs/tools), classify as `refactor(fw)` and add an entry in [Decision-Log](Decision-Log.md) with today's date.
 5) Update [CHANGELOG](../CHANGELOG.md) (Unreleased) with a concise bullet.
-6) Evaluate [Mini-ADR Auto-Capture](../Policy-Handbook.md#mini-adr-auto-capture-promptpilot) and add a mini-ADR when refactor changes rules/structure.
+6) Evaluate [Mini-PADR Auto-Capture](Policy-Handbook.md)#mini-padr-auto-capture-promptpilot) and add a mini-PADR when refactor changes rules/structure.
 
 ## Docs
 1) Update relevant files with concise, actionable content.
 2) Reference the change in transcript for traceability.
+
+

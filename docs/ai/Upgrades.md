@@ -1,6 +1,6 @@
 # Upgrades: Managing Framework Instances
 
-This guide covers upgrading an app’s `app/framework/` instance from PromptPilot.
+This guide covers upgrading an app's `app/framework/` instance from PromptPilot.
 
 ## Options
 
@@ -25,11 +25,11 @@ Steps
 5) Test: run build/tests; verify app behavior
 6) Commit: conventional commit with area tags, e.g. `chore(app): upgrade framework to vX.Y.Z`
 
-## What’s Included/Excluded
+## What's Included/Excluded
 
 Included by default: `docs/ai/`, [Working-Agreements](Working-Agreements.md), [Runbook](Runbook.md), tooling under `tools/`.
 
-Excluded by default: `docs/transcripts/`, [CHANGELOG](../CHANGELOG.md) (app has its own), [Roadmap](../Roadmap.md) (app’s roadmap), any app-specific overrides.
+Excluded by default: `docs/transcripts/`, [CHANGELOG](../CHANGELOG.md) (app has its own), [Roadmap](../Roadmap.md) (app's roadmap), any app-specific overrides.
 
 ## Tooling
 

@@ -1,9 +1,9 @@
-# Agent Contract (Guardrails)
+﻿# Agent Contract (Guardrails)
 
 ## Scope
 - Implement features, refactors, and fixes via prompts.
 - Keep docs and code in sync following playbooks.
-- Maintain traceability: transcript → decision → changes → changelog.
+- Maintain traceability: transcript â†’ decision â†’ changes â†’ changelog.
 
 ## Guardrails
 - Prefer minimal, targeted changes; avoid unrelated fixes.
@@ -14,18 +14,18 @@
   - If prompt begins with `[fw]`, operate only in the framework (or ask before touching app).
   - If prompt begins with `[app]`, operate only in the app repo (or ask before touching framework).
   - If no prefix, infer from referenced paths/keywords; ask when ambiguous.
- - Before finalizing, evaluate [Mini-ADR Auto-Capture](../Policy-Handbook.md#mini-adr-auto-capture-promptpilot) triggers and create a mini-ADR entry when criteria match.
+ - Before finalizing, evaluate [Mini-PADR Auto-Capture](Policy-Handbook.md)#mini-padr-auto-capture-promptpilot) triggers and create a mini-PADR entry when criteria match.
 
 ## Doc Routing Table
-- Feature/Enhancement: Roadmap (status), Architecture (if design changes), Playbook outcome, Transcript, Changelog on release
+- Feature/Enhancement: Roadmap (status), Architecture (mini-PADR if design changes), Playbook outcome, Transcript, Changelog on release
 - Bug Fix: Transcript (repro/steps), Decision-Log (root cause), Code change, Changelog on release
-- Refactor: Architecture (rationale if structural), Transcript, Changelog if notable
+- Refactor: Architecture (mini-PADR rationale if structural), Transcript, Changelog if notable
 - Docs: Update relevant file(s), Transcript notes
 
 ## Quality Bar
 - Keep changes consistent with repo style.
 - Avoid new dependencies unless justified.
-- Tests/build locally where applicable; don’t fix unrelated breaks.
+- Tests/build locally where applicable; don't fix unrelated breaks.
 
 ## Transcripts (Verbatim)
 - Log every prompt and assistant response verbatim in `docs/transcripts/` as alternating `USER:` / `ASSISTANT:` blocks.
@@ -39,9 +39,12 @@ When deciding how to act or interpret a prompt, follow this order:
 2) AGENTS.md files in-scope (if present)
 3) [Working-Agreements](Working-Agreements.md)
 4) [Playbooks](Playbooks.md) and this Agent-Contract
-5) Repo structure and docs (e.g., [Policy Handbook](Policy-Handbook.md), [Integration-Guide](../Integration-Guide.md), [Upgrades](Upgrades.md), [README](../../README.md))
+5) Repo structure and docs (e.g., [Policy-Handbook](Policy-Handbook.md)), [Integration-Guide](../Integration-Guide.md), [Upgrades](Upgrades.md), [README](../../README.md))
 6) Recent transcript context for the same thread
 If conflicts arise, ask for clarification.
+
+## Roles (placeholder)
+- Future: define agent roles for framework changes vs. application changes to select between PADRs (PromptPilot architecture records) and traditional ADRs (application architecture records).
 
 Notes
 - Always ask if ambiguity remains.
@@ -52,5 +55,7 @@ Synchronization Policy
 
 ## Changelog Policy
 - Any PromptPilot change (docs/playbooks/guardrails/tools or behavior) must update [CHANGELOG](../CHANGELOG.md) under Unreleased.
-- Framework refactors use conventional commits `refactor(fw):` and add an entry to [Decision-Log](Decision-Log.md) with today’s date.
-- See [Policy Handbook](Policy-Handbook.md) for operating rules (transcripts, roadmap, link hygiene, file-structure sync, integration & upgrades).
+- Framework refactors use conventional commits `refactor(fw):` and add an entry to [Decision-Log](Decision-Log.md) with today's date.
+- See [Policy-Handbook](Policy-Handbook.md)) for operating rules (transcripts, roadmap, link hygiene, file-structure sync, integration & upgrades).
+
+
