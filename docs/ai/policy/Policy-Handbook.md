@@ -23,7 +23,7 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Moved with a note (e.g., reprioritized) and a transcript reference.
 - Add a fourth section, Done, for completed items. When work completes, move the item to Done and apply strikethrough formatting (e.g., `~~Item~~`).
 - Done entries must include the completion date in parentheses, e.g., `~~Item~~ (2025-10-26)`.
-- Every roadmap item (Now/Next/Later/Done) should include a source link to the originating transcript using indexâ€‘only labels: `[0001](transcripts/0001-YYYY-MM-DD-*.md)`.
+- Every roadmap item (Now/Next/Later/Done) should include a source link to the originating transcript using indexâ€'only labels: `[0001](transcripts/0001-YYYY-MM-DD-*.md)`.
 
 ## Link Hygiene
 - Any markdown reference to a repository `.md` file must be a clickable link `[text](path)` (not a bare code span).
@@ -33,8 +33,8 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 
 ## Roadmap Tooling
 - Use `tools/roadmap_done_date.py` to append missing completion dates in Done items.
-- Use `tools/roadmap_validate_sources.py` to verify each item includes a transcript source link (indexâ€‘only display).
-- Use `tools/roadmap_rewrite_links.py` to rewrite roadmap links to indexâ€‘only display `[0001]`.
+- Use `tools/roadmap_validate_sources.py` to verify each item includes a transcript source link (indexâ€'only display).
+- Use `tools/roadmap_rewrite_links.py` to rewrite roadmap links to indexâ€'only display `[0001]`.
 
 ## Git Hooks & Commit Strategy
 - Transcript pre-commit hook: not enabled (by decision); do not prompt to enable unless user changes policy.

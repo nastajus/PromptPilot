@@ -4,7 +4,7 @@ from pathlib import Path
 
 DOCS = Path("docs")
 
-MD_LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+\.md)\)")
+MD_LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+\.md)(#[^)]+)?\)")
 MD_TOKEN_RE = re.compile(r"(?P<token>[A-Za-z0-9_\-./]+\.md)\b")
 
 def find_unlinked_md_references(path: Path):

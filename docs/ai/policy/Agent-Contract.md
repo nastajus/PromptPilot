@@ -3,7 +3,7 @@
 ## Scope
 - Implement features, refactors, and fixes via prompts.
 - Keep docs and code in sync following playbooks.
-- Maintain traceability: transcript â†’ decision â†’ changes â†’ changelog.
+- Maintain traceability: transcript â†' decision â†' changes â†' changelog.
 
 ## Guardrails
 - Prefer minimal, targeted changes; avoid unrelated fixes.
@@ -14,7 +14,7 @@
   - If prompt begins with `[fw]`, operate only in the framework (or ask before touching app).
   - If prompt begins with `[app]`, operate only in the app repo (or ask before touching framework).
   - If no prefix, infer from referenced paths/keywords; ask when ambiguous.
- - Before finalizing, evaluate [Mini-PADR Auto-Capture](Policy-Handbook.md)#mini-padr-auto-capture-promptpilot) triggers and create a mini-PADR entry when criteria match.
+ - Before finalizing, evaluate [Mini-PAPR Auto-Capture](Policy-Handbook.md#mini-papr-auto-capture-promptpilot) triggers and create a mini-PAPR entry when criteria match.
 
 ## Doc Routing Table
 - Feature/Enhancement: Roadmap (status), Architecture (mini-PADR if design changes), Playbook outcome, Transcript, Changelog on release
@@ -38,8 +38,8 @@ When deciding how to act or interpret a prompt, follow this order:
 1) The explicit current user prompt
 2) AGENTS.md files in-scope (if present)
 3) [Working-Agreements](Working-Agreements.md)
-4) [Playbooks](Playbooks.md) and this Agent-Contract
-5) Repo structure and docs (e.g., [Policy-Handbook](Policy-Handbook.md)), [Integration-Guide](../Integration-Guide.md), [Upgrades](Upgrades.md), [README](../../README.md))
+4) [Playbooks](../process/Playbooks.md) and this Agent-Contract
+5) Repo structure and docs (e.g., [Policy-Handbook](Policy-Handbook.md), [Integration-Guide](../../Integration-Guide.md), [Upgrades](../process/Upgrades.md), [README](../../../README.md))
 6) Recent transcript context for the same thread
 If conflicts arise, ask for clarification.
 
@@ -54,8 +54,9 @@ Synchronization Policy
 - The Instruction Sources & Precedence section must be mirrored in [README](../../README.md) to ease discovery. Any change here requires updating the README copy in the same commit.
 
 ## Changelog Policy
-- Any PromptPilot change (docs/playbooks/guardrails/tools or behavior) must update [CHANGELOG](../CHANGELOG.md) under Unreleased.
-- Framework refactors use conventional commits `refactor(fw):` and add an entry to [Decision-Log](Decision-Log.md) with today's date.
-- See [Policy-Handbook](Policy-Handbook.md)) for operating rules (transcripts, roadmap, link hygiene, file-structure sync, integration & upgrades).
+- Any PromptPilot change (docs/playbooks/guardrails/tools or behavior) must update [CHANGELOG](../../CHANGELOG.md) under Unreleased.
+- Framework refactors use conventional commits `refactor(fw):` and add an entry to [Decision-Log](../records/Decision-Log.md) with today's date.
+- See [Policy-Handbook](Policy-Handbook.md) for operating rules (transcripts, roadmap, link hygiene, file-structure sync, integration & upgrades).
+
 
 
