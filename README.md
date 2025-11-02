@@ -67,10 +67,10 @@ If you prefer submodules, see docs/Integration-Guide.md for commands. Subtrees a
 - [docs/ai/policy/Working-Agreements.md](docs/ai/policy/Working-Agreements.md) — Process, branching, release cadence
 - [docs/ai/process/Runbook.md](docs/ai/process/Runbook.md) — How to run, build, test, export transcripts
 - [docs/CHANGELOG.md](docs/CHANGELOG.md) — Releases (Keep a Changelog format)
-- [docs/ai/Agent-Contract.md](docs/ai/Agent-Contract.md) — Agent scope, guardrails, doc routing table
-- [docs/ai/Prompting-Guide.md](docs/ai/Prompting-Guide.md) — Prompt format + tags
-- [docs/ai/Playbooks.md](docs/ai/Playbooks.md) — Feature/refactor/bug/docs workflows
-- [docs/ai/Decision-Log.md](docs/ai/Decision-Log.md) — AI-related decisions not covered by ADRs
+- [docs/ai/policy/Agent-Contract.md](docs/ai/policy/Agent-Contract.md) - Agent scope, guardrails, doc routing table
+- [docs/ai/policy/Prompting-Guide.md](docs/ai/policy/Prompting-Guide.md) - Prompt format + tags
+- [docs/ai/process/Playbooks.md](docs/ai/process/Playbooks.md) - Feature/refactor/bug/docs workflows
+- [docs/ai/records/Decision-Log.md](docs/ai/records/Decision-Log.md) - AI-related decisions not covered by PAPRs
 - [docs/Integration-Guide.md](docs/Integration-Guide.md) — Subtree/submodule integration
 - [docs/File-Structure.md](docs/File-Structure.md) — Source and instance layouts; sync policy
 - [docs/ai/process/Upgrades.md](docs/ai/process/Upgrades.md) — Upgrading PromptPilot instances
@@ -79,7 +79,9 @@ If you prefer submodules, see docs/Integration-Guide.md for commands. Subtrees a
 - [docs/templates/](docs/templates) — Prompt templates for Feature/Bug
 - [tools/export_transcripts.py](tools/export_transcripts.py) — Optional transcript to DOCX exporter
 - [tools/sync_instance.py](tools/sync_instance.py) — Sync vendored instance in app/framework
-- [tools/scaffold_app.py](tools/scaffold_app.py) — Create minimal app skeleton
+- [docs/ai/policy/Agent-State.md](docs/ai/policy/Agent-State.md) - Toggleable behaviors (roadmap propose, transcript enforce, etc.)
+- [docs/Tools-Guide.md](docs/Tools-Guide.md) - Human-facing guide to tools/
+- [tools/scaffold_app.py](tools/scaffold_app.py) - Create minimal app skeleton
 
 ## Instruction Sources & Precedence
 
@@ -112,4 +114,5 @@ See [docs/File-Structure.md](docs/File-Structure.md) for the current repository 
 
 - Phase 1: finalize this minimal doc set and conventions
 - Phase 2: apply the framework while building a sample app, iterating both docs and product as we go
+
 

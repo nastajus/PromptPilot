@@ -1,0 +1,9 @@
+{
+  "roadmap_propose_enabled": true,
+  "transcript_enforce": true,
+  "changelog_warn_len": 160,
+  "mentions_policy": "keep_first_and_last_3",
+  "records_mode": "papr_for_promptpilot_and_adr_for_app",
+  "integration_strategy": "subtree"
+}
+

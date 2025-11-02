@@ -13,4 +13,6 @@ $PY tools/ref_link_audit.py || exit $?
 $PY tools/ensure_changelog_updated.py || exit $?
 # transcript existence check (must have a transcript for today's date)
 $PY tools/ensure_transcript_today.py || exit $?
+# auto-generate tools guide
+$PY tools/gen_tools_doc.py && git add docs/Tools-Guide.md
 exit 0

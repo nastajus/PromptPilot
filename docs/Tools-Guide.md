@@ -1,0 +1,22 @@
+# Tools Guide
+
+List of helper scripts under `tools/`.
+
+- `agent_state.py` — No description available.
+- `changelog_suggest.py` — No description available.
+- `ensure_changelog_updated.py` — No description available.
+- `ensure_transcript_today.py` — No description available.
+- `export_transcripts.py` — No description available.
+- `gen_tools_doc.py` — No description available.
+- `link_audit.py` — No description available.
+- `next_transcript_name.py` — No description available.
+- `ref_link_audit.py` — No description available.
+- `roadmap_done_date.py` — No description available.
+- `roadmap_ingest.py` — No description available.
+- `roadmap_propose_and_apply.py` — No description available.
+- `roadmap_rewrite_links.py` — No description available.
+- `roadmap_validate_sources.py` — No description available.
+- `sanitize_md.py` — No description available.
+- `scaffold_app.py` — No description available.
+- `suggest_padr.py` — No description available.
+- `sync_instance.py` — No description available.
