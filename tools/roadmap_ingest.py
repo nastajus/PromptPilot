@@ -32,7 +32,8 @@ def main():
     print(f"Section: {section}")
     print(f"Title: {title}")
     print("Link: to be set to the new transcript [000x]")
+    print("\nTo apply:")
+    print("  python tools/roadmap_propose_and_apply.py --section '" + section + "' --title '" + title.replace("'","\'") + "' --transcript transcripts/NNNN-YYYY-MM-DD-slug.md --apply")
 
 if __name__ == '__main__':
     main()
-
