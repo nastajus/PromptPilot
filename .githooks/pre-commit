@@ -8,12 +8,9 @@ $PY tools/sanitize_md.py
 # roadmap validations
 $PY tools/roadmap_validate_sources.py || exit $?
 # in-doc link audit
-$PY tools/ref_link_audit.py
+$PY tools/ref_link_audit.py || exit $?
 # changelog enforcement
 $PY tools/ensure_changelog_updated.py || exit $?
-STATUS=$?
-if [ $STATUS -ne 0 ]; then
-  echo "Pre-commit failed: fix unlinked .md references (see above)." 1>&2
-  exit $STATUS
-fi
+# transcript existence check (must have a transcript for today's date)
+$PY tools/ensure_transcript_today.py || exit $?
 exit 0

@@ -37,8 +37,8 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Use `tools/roadmap_rewrite_links.py` to rewrite roadmap links to indexâ€'only display `[0001]`.
 
 ## Git Hooks & Commit Strategy
-- Transcript pre-commit hook: not enabled (by decision); do not prompt to enable unless user changes policy.
-- Ref-link audit pre-commit hook: recommended; see [Runbook](process/Runbook.md) to enable. Hook runs `python tools/ref_link_audit.py` and blocks commits on violations.
+- Transcript pre-commit hook: enabled. A transcript file for today's date must be staged (one prompt → one new file); commits without it are blocked.
+- Ref-link audit pre-commit hook: enabled; see [Runbook](process/Runbook.md). Hook runs `python tools/ref_link_audit.py`.
 - Commit grouping: group related changes into logical commits per prompt; include transcripts and doc updates. Auto-committing at end of prompt is allowed under this policy and must be reflected in transcripts and changelog.
 
 ## File Structure Sync
@@ -69,5 +69,7 @@ Checklist (per prompt)
 Decision-Log vs. Mini-PAPR
 - Mini-PAPR (Architecture): persistent design choices about structure, rules, or flows that shape future behavior.
 - Decision-Log (ai/Decision-Log): dated, prompt-scoped rationale for AI-specific decisions, experiments, or interim policies; may reference the corresponding ADR.
+
+
 
 
