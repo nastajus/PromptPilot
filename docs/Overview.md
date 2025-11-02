@@ -15,7 +15,7 @@ PromptPilot is a compact, practical framework assisting software development as 
 
 ## Dual Intent
 - PromptPilot: governs, filters, and guides prompting behaviors, enforcing consistent process, policy, and traceability.
-- Consumer App(s): any software project created under PromptPilot’s guidance (UI/CLI/services, etc.); PromptPilot aims to keep creation well‑controlled and repeatable regardless of stack.
+- Consumer App(s): any software project created under PromptPilot's guidance (UI/CLI/services, etc.); PromptPilot aims to keep creation well‑controlled and repeatable regardless of stack.
 
 ## Orientation
 - What PromptPilot governs: AI behavior, process flow, and decision traceability via a lean set of controls.
