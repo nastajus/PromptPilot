@@ -5,6 +5,7 @@ List of helper scripts under `tools/`.
 - `agent_state.py` — No description available.
 - `changelog_suggest.py` — No description available.
 - `ensure_changelog_updated.py` — No description available.
+- `ensure_transcript_per_prompt.py` — No description available.
 - `ensure_transcript_today.py` — No description available.
 - `export_transcripts.py` — No description available.
 - `gen_tools_doc.py` — No description available.
