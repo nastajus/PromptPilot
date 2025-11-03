@@ -1,3 +1,4 @@
+"""Pre-commit enforcement: one prompt → one transcript file."""
 import subprocess
 import sys
 

@@ -1,3 +1,8 @@
+"""CHANGELOG bullet suggester.
+
+Examines staged files (via `git diff --cached --name-only`) and prints
+concise Unreleased bullet suggestions to help maintain `docs/CHANGELOG.md`.
+Intended as a writing aid, not an enforcer."""
 import subprocess
 
 GOV_PREFIXES = (

@@ -1,3 +1,4 @@
+"""Normalize problematic Unicode punctuation in Markdown files."""
 from pathlib import Path
 import sys
 

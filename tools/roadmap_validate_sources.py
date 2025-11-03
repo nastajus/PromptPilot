@@ -1,3 +1,4 @@
+"""Validate that each Roadmap item has a transcript link."""
 from pathlib import Path
 import re
 import sys

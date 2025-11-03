@@ -32,10 +32,8 @@ def main():
 
 if __name__ == '__main__':
     main()
-"""
-Roadmap proposer/apply helper.
+"""Roadmap proposer/apply helper.
 
 Inserts a single list item into a named section (Now/Next/Later/Done) in
 `docs/Roadmap.md` with an index-only transcript link label `[000x]`.
-Usage: `python tools/roadmap_propose_and_apply.py --section Next --title '...' --transcript transcripts/NNNN-YYYY-MM-DD-slug.md --apply`
-"""
+Usage: `python tools/roadmap_propose_and_apply.py --section Next --title '...' --transcript transcripts/NNNN-YYYY-MM-DD-slug.md --apply`"""

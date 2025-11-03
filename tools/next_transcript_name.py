@@ -1,3 +1,4 @@
+"""Suggest the next transcript filename for today (timezone-aware)."""
 from pathlib import Path
 from datetime import datetime
 import json

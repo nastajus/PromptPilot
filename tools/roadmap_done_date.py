@@ -1,3 +1,4 @@
+"""Append missing `(YYYY-MM-DD)` dates to Done items in docs/Roadmap.md."""
 from pathlib import Path
 from datetime import datetime
 import re

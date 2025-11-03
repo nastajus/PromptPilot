@@ -1,3 +1,4 @@
+"""In-document reference link audit with anchor support."""
 import re
 import sys
 from pathlib import Path

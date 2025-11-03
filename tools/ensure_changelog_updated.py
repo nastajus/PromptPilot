@@ -1,3 +1,7 @@
+"""Pre-commit enforcement for CHANGELOG updates.
+
+If governance docs are staged, require `docs/CHANGELOG.md` to be staged too.
+Warn (non-blocking) if Unreleased bullets exceed ~160 chars."""
 import subprocess
 import sys
 

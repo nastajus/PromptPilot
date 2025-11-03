@@ -1,3 +1,7 @@
+"""Transcript exporter to DOCX with left/right alignment.
+
+Reads transcript Markdown files (alternating USER/ASSISTANT blocks) and
+writes .docx files with role-aligned paragraphs for easier reading."""
 import sys
 from pathlib import Path
 

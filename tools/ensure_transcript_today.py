@@ -1,3 +1,4 @@
+"""Legacy pre-commit check: transcript for today's date (superseded)."""
 import sys
 from pathlib import Path
 from datetime import datetime

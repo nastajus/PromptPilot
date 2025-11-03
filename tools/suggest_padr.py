@@ -1,5 +1,6 @@
 import subprocess
 import sys
+"""Suggest a PAPR stub for governance-impacting changes (staged files)."""
 from pathlib import Path
 
 TEMPLATE = """

@@ -1,4 +1,5 @@
 import argparse
+"""Scaffold a minimal app skeleton (app/index.html)."""
 from pathlib import Path
 
 TEMPLATE_INDEX = """<!doctype html>
