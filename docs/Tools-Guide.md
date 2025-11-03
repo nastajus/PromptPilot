@@ -2,6 +2,16 @@
 
 Human-facing reference for scripts in `tools/`. Each item links directly to the source file.
 
+## [add_learning.py](../tools/add_learning.py)
+
+Append a Learning entry to the Learning Journal.
+
+Usage:
+  python tools/add_learning.py --title "..." --notes "..." [--tags "a,b"] [--source transcripts/NNNN-YYYY-MM-DD-slug.md]
+
+Writes a dated entry at the top of the Entries section in
+docs/ai/records/Learning-Journal.md.
+
 ## [agent_state.py](../tools/agent_state.py)
 
 Agent State toggles manager.

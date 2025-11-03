@@ -66,3 +66,9 @@ References:
 - ADR best practices (what merits an ADR/PADR vs decision log versus changelog)
 - Product roadmap vs release notes (scope, audience, and criteria differences)
 Consequences: Shared understanding anchors criteria; reduces ambiguity in auto-classification.
+
+### PADR-009: Separate Learning Journal from PADRs
+Status: Accepted
+Context: Some entries recorded as PADRs are not decisions but personal learnings and researchables that inform future architecture/governance.
+Decision: Introduce a human-facing `Learning-Journal` (docs/ai/records/Learning-Journal.md) to capture learnings, insights, and references. Reserve PADRs for discrete architectural decisions and their trade-offs.
+Consequences: Clearer separation between decisions (PADRs) and learnings; easier review for others while preserving author’s learning path.

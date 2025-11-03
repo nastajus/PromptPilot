@@ -8,6 +8,7 @@ PromptPilot is a compact, practical framework assisting software development as 
 - Minimize document surface area yet remain complete enough for real delivery
 - Compress AI governance into the smallest effective surface that still enables productive software development
 - Log prompts/decisions for traceability and learning
+- Support learning-by-doing: maintain a human-facing Learning Journal capturing insights and references while evolving PromptPilot
 - Be stack-agnostic and reusable as a template
 - Rigorously define and maintain file system layout for:
   - PromptPilot source (root framework under active development), and
@@ -28,6 +29,7 @@ PromptPilot is a compact, practical framework assisting software development as 
 - Auto-update CHANGELOG with concise bullets per prompt.
 - Always persist transcripts verbatim with correct local date.
 - Record decisions in Decision-Log and PAPR entries in Architecture when governance changes occur.
+ 
 
 ## Non-Goals
 - Heavyweight governance or complex tooling
