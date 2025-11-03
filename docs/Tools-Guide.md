@@ -38,11 +38,18 @@ Warn (non-blocking) if Unreleased bullets exceed ~160 chars.
 
 ## [ensure_transcript_per_prompt.py](../tools/ensure_transcript_per_prompt.py)
 
-Pre-commit enforcement: one prompt → one transcript file.
+Pre-commit enforcement: one prompt ? one transcript file.
+
+Ensures that each commit adds at least one new file under `docs/transcripts/`.
+Prevents accidental loss of prompt history by blocking commits with no
+new transcript files.
 
 ## [ensure_transcript_today.py](../tools/ensure_transcript_today.py)
 
 Legacy pre-commit check: transcript for today's date (superseded).
+
+Superseded by `ensure_transcript_per_prompt.py`; kept for reference and
+for users preferring a date-based safeguard.
 
 ## [export_transcripts.py](../tools/export_transcripts.py)
 
@@ -70,7 +77,10 @@ Each date section lists items as: - [NNNN](transcripts/NNNN-YYYY-MM-DD-slug.md) 
 
 ## [link_audit.py](../tools/link_audit.py)
 
-No description available.
+Curated README link audit.
+
+Reports `docs/*.md` (excluding transcripts) that are not linked from
+README's File Map. Helps keep top-level navigation curated yet consistent.
 
 ## [next_transcript_name.py](../tools/next_transcript_name.py)
 
