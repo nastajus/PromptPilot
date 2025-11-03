@@ -5,7 +5,7 @@ import sys
 ROADMAP = Path('docs/Roadmap.md')
 text = ROADMAP.read_text(encoding='utf-8')
 
-sections = ['## Now', '## Next', '## Later', '## Done']
+sections = ['## Now', '## Next', '## Later', '## Done', '## Defer']
 current = None
 issues = []
 for line in text.splitlines():

@@ -15,6 +15,11 @@ transcript enforcement, status printing).
 - `gen_tools_doc.py` — No description available.
 - `link_audit.py` — No description available.
 - `next_transcript_name.py` — No description available.
+- `normalize_transcript_dates.py` — Normalize transcript filenames' dates based on file modification date.
+
+Renames docs/transcripts/NNNN-YYYY-MM-DD-slug.md to use the file's local
+modification date (YYYY-MM-DD). Updates references across docs/ accordingly.
+Use --min-index to limit renames to indices >= value.
 - `ref_link_audit.py` — No description available.
 - `roadmap_done_date.py` — No description available.
 - `roadmap_ingest.py` — No description available.
