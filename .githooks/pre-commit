@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env sh
+#!/usr/bin/env sh
 # PromptPilot pre-commit: enforce in-doc markdown link hygiene
 
 # Use repo-local Python to run the audit; fall back to 'python'
@@ -11,8 +11,7 @@ $PY tools/roadmap_validate_sources.py || exit $?
 $PY tools/ref_link_audit.py || exit $?
 # changelog enforcement
 $PY tools/ensure_changelog_updated.py || exit $?
-# transcript existence check (must have a transcript for today's date)
-$PY tools/ensure_transcript_per_prompt.py || exit $?
+## transcript checks\r\n$PY tools/ensure_transcript_per_prompt.py || exit $?\r\n$PY tools/validate_transcript_dates.py || exit $?
 # auto-generate tools guide
 $PY tools/gen_tools_doc.py && git add docs/Tools-Guide.md
 exit 0
