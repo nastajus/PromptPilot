@@ -6,5 +6,6 @@
   "records_mode": "papr_for_promptpilot_and_adr_for_app",
   "integration_strategy": "subtree",
   "status_with_every_reply": true,
-  "auto_transcript_on_reply": true
+  "auto_transcript_on_reply": true,
+  "show_turn_status": true
 }

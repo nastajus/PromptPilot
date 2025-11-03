@@ -32,9 +32,12 @@ Single backlog: Now / Next / Later / Done.
 - ~~Reorganize docs/ai into policy/process/records~~ (2025-10-27) [0015](transcripts/0015-2025-10-27-three-transcripts-and-abcde.md)
 - ~~Add roadmap ingest and changelog suggester helpers~~ (2025-10-27) [0015](transcripts/0015-2025-10-27-three-transcripts-and-abcde.md)
 - ~~Add Overview Orientation section~~ (2025-10-27) [0015](transcripts/0015-2025-10-27-three-transcripts-and-abcde.md)
- - ~~Enable transcript per-prompt enforcement~~ (2025-10-27) [0020](transcripts/0020-2025-10-27-enable-auto-propose-roadmap-and-transcript-per-prompt.md)
- - ~~Add Agent State toggles and status printer~~ (2025-10-27) [0019](transcripts/0019-2025-10-27-auto-propose-and-state-system.md)
- - ~~Auto-generate Tools-Guide from tool docstrings~~ (2025-10-27) [0021](transcripts/0021-2025-10-27-add-tool-docstrings.md)
+ - ~~Enable transcript per-prompt enforcement~~ (2025-10-27) [0020](transcripts/0020-2025-11-02-10-27-enable-auto-propose-roadmap-and-transcript-per-prompt.md)
+ - ~~Add Agent State toggles and status printer~~ (2025-10-27) [0019](transcripts/0019-2025-11-02-10-27-auto-propose-and-state-system.md)
+ - ~~Auto-generate Tools-Guide from tool docstrings~~ (2025-10-27) [0021](transcripts/0021-2025-11-02-10-27-add-tool-docstrings.md)
+
+## Defer
+- Bulletproof pre-send capture (client/editor hook) — reason: out-of-scope at present [0025](transcripts/0025-2025-11-03-defer-hard-capture.md)
 ## Milestones (draft)
 - M1: Framework ready (Phase 1 complete)
 - M2: Placeholder Test Driver app created and driven end-to-end by PromptPilot (Phase 2 base)

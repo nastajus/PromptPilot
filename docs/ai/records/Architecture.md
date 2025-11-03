@@ -41,3 +41,9 @@ Context: PromptPilot is an evolving epistemic system; document structure and rul
 Decision: Establish mini-PAPR auto-capture triggers and checklist (see [Policy-Handbook](../policy/Policy-Handbook.md), Mini-PAPR Auto-Capture section).
 Consequences: Reduced cognitive overhead; consistent capture of meaningful changes; improved traceability.
 
+### PADR-006: Why auto-transcript didn’t show before
+Status: Accepted
+Context: Users expected a new transcript file to appear automatically for every prompt. Some turns didn’t produce a transcript without an explicit follow‑up.
+Decision: Record the explanation verbatim for future reference:
+“The assistant can only write files during its own turn; there’s no external hook to capture your prompt text pre‑send. Pre‑commit checks run on commit, not on reply. That’s why I now write the transcript file at the start of my reply (policy toggle) and the hook enforces per‑commit presence. If you want a hard guarantee even before my reply, you need a client/editor “pre‑send” capture (e.g., a VS Code extension or harness middleware) that writes the prompt to docs/transcripts/ as you hit send.”
+Consequences: We add two safeguards the assistant controls (write‑on‑reply + pre‑commit per‑prompt enforcement). A hard guarantee requires client‑side pre‑send capture.
