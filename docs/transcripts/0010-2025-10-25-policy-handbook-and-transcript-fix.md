@@ -1,6 +1,8 @@
 Date: 2025-10-25
 Index: 0010
 
+Title: Policy handbook and transcript fix
+
 USER:
 let's go with option A for now. i want you to record this and concisely mention alternatives in a mini ADR.
 

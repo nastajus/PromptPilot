@@ -1,6 +1,8 @@
 Date: 2025-11-02
 Index: 0020
 
+Title: Enable auto propose roadmap and transcript per prompt
+
 USER:
 Enable auto-propose at end of each turn.  rename it to auto-propose-roadmap, as it's ambiguous what's being proposed otherwise. 
 

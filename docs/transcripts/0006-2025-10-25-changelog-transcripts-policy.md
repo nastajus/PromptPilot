@@ -1,6 +1,8 @@
 Date: 2025-10-25
 Index: 0006
 
+Title: Changelog transcripts policy
+
 USER:
 so far 3 different prompts have resulted in 3 different major changes to the structure of this pp system, but nothing is marked in the docs/CHANGELOG.md file. let's consider it as a promptpilot change log. do your best to try to determine and summarize all the changes so far since this project's inception into that file. please update so that this happens automatically.
 

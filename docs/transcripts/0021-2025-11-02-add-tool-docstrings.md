@@ -1,6 +1,8 @@
 Date: 2025-11-02
 Index: 0021
 
+Title: Add tool docstrings
+
 USER:
 add module-level docstrings to each tool now to enrich the Tools-Guide (one commit)
 

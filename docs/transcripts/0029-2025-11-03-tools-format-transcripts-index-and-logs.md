@@ -1,6 +1,8 @@
 ﻿Date: 2025-11-03
 Index: 0029
 
+Title: Tools format transcripts index and logs
+
 USER:
 you can add header to all future and past. 
 

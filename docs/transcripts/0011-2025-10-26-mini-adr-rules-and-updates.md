@@ -1,6 +1,8 @@
 Date: 2025-10-26
 Index: 0011
 
+Title: Mini adr rules and updates
+
 USER:
 i am unsatisfied with the current architecture update history. it's rarely updating the way i expected it to.  i realize part of this is due to the nature of promptpilot, it's a primarily AI-driven web of markdown documents, and not a traditional software layout/structure.  hence i'd like us to design a distinct type of an automatic ruleset for you to check for every prompt, to better decide what to include.
 

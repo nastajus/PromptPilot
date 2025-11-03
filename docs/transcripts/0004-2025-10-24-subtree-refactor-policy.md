@@ -1,6 +1,8 @@
 Date: 2025-10-24
 Index: 0004
 
+Title: Subtree refactor policy
+
 USER:
 i was about to say let's proceed incrementally, go ahead as submodule, let's tag it.  however i just learned about subtrees, and that seems better. can you change to use that instead.
 

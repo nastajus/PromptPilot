@@ -10,6 +10,17 @@ Reads/writes `docs/ai/policy/agent_state.json` and prints or updates
 toggle values that control assistant behaviors (e.g., auto_propose_roadmap,
 transcript enforcement, status printing).
 
+## [changelog_auto_append.py](../tools/changelog_auto_append.py)
+
+Auto-append concise Unreleased bullets to docs/CHANGELOG.md based on staged files.
+
+Heuristics (non-exhaustive):
+ - If tools/*transcripts* or docs/transcripts/* staged: add a Transcripts bullet
+ - If tools/gen_tools_doc.py or docs/Tools-Guide.md staged: add a Tools-Guide bullet
+ - If docs/ai/policy/* or docs/ai/records/* staged: add a Policy/Records bullet
+
+Runs before the enforcer so that CHANGELOG is staged automatically.
+
 ## [changelog_suggest.py](../tools/changelog_suggest.py)
 
 CHANGELOG bullet suggester.
@@ -92,7 +103,12 @@ No description available.
 
 ## [roadmap_propose_and_apply.py](../tools/roadmap_propose_and_apply.py)
 
-No description available.
+Roadmap proposer/apply helper.
+
+Inserts a single list item into a named section (Now/Next/Later/Done) in
+`docs/Roadmap.md` with an index-only transcript link label `[000x]`.
+Usage: `python tools/roadmap_propose_and_apply.py --section Next --title '...'
+--transcript transcripts/NNNN-YYYY-MM-DD-slug.md --apply`
 
 ## [roadmap_rewrite_links.py](../tools/roadmap_rewrite_links.py)
 
@@ -102,17 +118,20 @@ No description available.
 
 Validate that each Roadmap item has a transcript link.
 
+Accepts index-only labels like `[0001](transcripts/0001-...)` and does not
+require the old `[src: ...]` format.
+
 ## [sanitize_md.py](../tools/sanitize_md.py)
 
 Normalize problematic Unicode punctuation in Markdown files.
 
 ## [scaffold_app.py](../tools/scaffold_app.py)
 
-No description available.
+Scaffold a minimal app skeleton (app/index.html).
 
 ## [suggest_padr.py](../tools/suggest_padr.py)
 
-No description available.
+Suggest a PAPR stub for governance-impacting changes (staged files).
 
 ## [sync_instance.py](../tools/sync_instance.py)
 
@@ -126,6 +145,7 @@ Adds (if missing) at the very top of each transcript:
 
   Date: YYYY-MM-DD
   Index: NNNN
+  Title: <derived from filename slug>
 
 The date and index are derived from the filename `NNNN-YYYY-MM-DD-...md`.
 Existing content is preserved below a blank line.

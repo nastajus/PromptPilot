@@ -1,6 +1,8 @@
 Date: 2025-11-02
 Index: 0022
 
+Title: Tools guide and transcripts auto
+
 USER:
 The tools guide still no descriptions for any tools.
 

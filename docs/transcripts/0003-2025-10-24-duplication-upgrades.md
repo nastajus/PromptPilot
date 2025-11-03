@@ -1,6 +1,8 @@
 Date: 2025-10-24
 Index: 0003
 
+Title: Duplication upgrades
+
 USER:
 i like the name PromptPilot, let's go with that.
 

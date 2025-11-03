@@ -1,6 +1,8 @@
 Date: 2025-11-02
 Index: 0026
 
+Title: Turn status and transcripts
+
 USER:
 you can append to PADR 6 that The only gap is when a turn can’t complete or before send — that needs client pre‑send. 
 

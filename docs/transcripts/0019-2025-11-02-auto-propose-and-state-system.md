@@ -1,6 +1,8 @@
 Date: 2025-11-02
 Index: 0019
 
+Title: Auto propose and state system
+
 USER:
 i like the idea of "enable propose". this inspires a new feature idea. i'd like a way to easily track and see various agent behaviors encoding in this project, such as this propose system. i'd like a way to print all such active toggleable states into prompt. i'd like to consolidate all such possible agent states into a particular file, that can be seen persisted offline. i'd like this file automatically updated once other such state change functionalities are created. i'd like you to scour the existing implementation if any other existing behavior already qualifies to meet this agent-state-modifying criteria. i'm doubtful but perhaps one such exists, the differentiation between PDRs and APDRs. such changes will be tied to the major upcoming concept of agent modes, not yet implemented as far as i expect it. i'd like the appropriate files updated with this overarching large design intent.  i want a way to be able to at any time, invoke a printout response in chat, of the active/inactive, with an appropriately brief prompt text. please design and implement.
 

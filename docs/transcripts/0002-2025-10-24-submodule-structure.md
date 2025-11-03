@@ -1,6 +1,8 @@
 Date: 2025-10-24
 Index: 0002
 
+Title: Submodule structure
+
 ASSISTANT:
 Here’s a minimal, agent-friendly framework scaffolded and ready to use. I also started transcript logging with this exchange.
 

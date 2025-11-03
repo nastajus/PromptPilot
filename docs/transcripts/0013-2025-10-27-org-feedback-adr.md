@@ -1,6 +1,8 @@
 Date: 2025-10-27
 Index: 0013
 
+Title: Org feedback adr
+
 USER:
 i want the organization feedback to put into an ADR, all of it. especially the benefits, trade-offs, and against-best-practices.
 

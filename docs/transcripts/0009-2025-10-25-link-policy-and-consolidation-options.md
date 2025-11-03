@@ -1,6 +1,8 @@
 Date: 2025-10-25
 Index: 0009
 
+Title: Link policy and consolidation options
+
 USER:
 i disagree with new/renamed docs must be linked in README, i just meant that specific instance. i want the readme to be reasonably well curated, and not exhaustive. it's a slight misinterpretation. what i meant was, whenever a new MD file or an exist MD file is referred to, i always want every reference inside MD files to be a link, rather than simply `escaped`. however this has nothing to do with README. i don't want this specific rule tied to the readme, just in general. otherwise the link hygine policy is good, just needs a slight adjustment. 
 
