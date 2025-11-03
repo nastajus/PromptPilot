@@ -2,7 +2,11 @@
 
 List of helper scripts under `tools/`.
 
-- `agent_state.py` — No description available.
+- `agent_state.py` — Agent State toggles manager.
+
+Reads/writes `docs/ai/policy/agent_state.json` and prints or updates
+toggle values that control assistant behaviors (e.g., auto_propose_roadmap,
+transcript enforcement, status printing).
 - `changelog_suggest.py` — No description available.
 - `ensure_changelog_updated.py` — No description available.
 - `ensure_transcript_per_prompt.py` — No description available.

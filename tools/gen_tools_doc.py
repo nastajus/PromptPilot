@@ -1,5 +1,11 @@
+﻿"""
+Generate docs/Tools-Guide.md from module-level docstrings.
+
+Scans `tools/` for Python files and extracts the module docstring using
+`ast.get_docstring`. Falls back to the first top-level comment when missing.
+"""
+import ast
 from pathlib import Path
-import re
 
 TOOLS = Path('tools')
 OUT = Path('docs/Tools-Guide.md')
@@ -7,17 +13,18 @@ OUT = Path('docs/Tools-Guide.md')
 def extract_doc(p: Path):
     try:
         text = p.read_text(encoding='utf-8')
+        mod = ast.parse(text)
+        ds = ast.get_docstring(mod)
+        if ds:
+            return ds.strip()
+        # fallback to first comment lines
+        for line in text.splitlines():
+            if line.strip().startswith('#'):
+                return line.strip('# ').strip()
+            if line.strip():
+                break
     except Exception:
         return None
-    m = re.match(r'\s*"""(.*?)"""', text, re.S)
-    if m:
-        return m.group(1).strip()
-    # fallback to first comment lines
-    for line in text.splitlines():
-        if line.strip().startswith('#'):
-            return line.strip('# ').strip()
-        if line.strip():
-            break
     return None
 
 def main():
@@ -32,9 +39,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-"""
-Generate docs/Tools-Guide.md from module-level docstrings.
-
-Scans `tools/` for Python files and extracts the first module docstring or
-top comment to produce a human-facing summary of utilities.
-"""

@@ -1,3 +1,10 @@
+"""
+Agent State toggles manager.
+
+Reads/writes `docs/ai/policy/agent_state.json` and prints or updates
+toggle values that control assistant behaviors (e.g., auto_propose_roadmap,
+transcript enforcement, status printing).
+"""
 import argparse
 import json
 from pathlib import Path
