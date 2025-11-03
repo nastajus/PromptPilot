@@ -35,11 +35,7 @@ Single backlog: Now / Next / Later / Done.
  - ~~Enable transcript per-prompt enforcement~~ (2025-10-27) [0020](transcripts/0020-2025-11-02-enable-auto-propose-roadmap-and-transcript-per-prompt.md)
  - ~~Add Agent State toggles and status printer~~ (2025-10-27) [0019](transcripts/0019-2025-11-02-auto-propose-and-state-system.md)
 - ~~Auto-generate Tools-Guide from tool docstrings~~ (2025-10-27) [0021](transcripts/0021-2025-11-02-add-tool-docstrings.md)
-- ~~Normalize transcript dates to Agent State timezone~~ (2025-11-02) [0024](transcripts/0024-2025-11-02-papr6-and-date-fix.md) [0025](transcripts/0025-2025-11-02-defer-hard-capture.md) [0026](transcripts/0026-2025-11-02-turn-status-and-transcripts.md)
-- ~~Remove stray "-10-27-" from transcript slugs 0019–0023~~ (2025-11-02) [0028](transcripts/0028-2025-11-02-clean-double-date-and-validate.md)
-- ~~Add transcript headers (Date/Index) and validator (header vs filename)~~ (2025-11-03) [0029](transcripts/0029-2025-11-03-tools-format-transcripts-index-and-logs.md)
-- ~~Add transcripts index (0000-INDEX.md) grouped by date~~ (2025-11-03) [0029](transcripts/0029-2025-11-03-tools-format-transcripts-index-and-logs.md)
-- ~~Reformat Tools-Guide with clickable links and section layout~~ (2025-11-03) [0029](transcripts/0029-2025-11-03-tools-format-transcripts-index-and-logs.md)
+
 
 ## Defer
 - Bulletproof pre-send capture (client/editor hook) — reason: out-of-scope at present [0025](transcripts/0025-2025-11-02-defer-hard-capture.md)

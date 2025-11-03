@@ -46,4 +46,13 @@ Status: Accepted
 Context: Users expected a new transcript file to appear automatically for every prompt. Some turns didn’t produce a transcript without an explicit follow‑up.
 Decision: Record the explanation verbatim for future reference:
 “The assistant can only write files during its own turn; there’s no external hook to capture your prompt text pre‑send. Pre‑commit checks run on commit, not on reply. That’s why I now write the transcript file at the start of my reply (policy toggle) and the hook enforces per‑commit presence. If you want a hard guarantee even before my reply, you need a client/editor “pre‑send” capture (e.g., a VS Code extension or harness middleware) that writes the prompt to docs/transcripts/ as you hit send.”
-Consequences: We add two safeguards the assistant controls (write‑on‑reply + pre‑commit per‑prompt enforcement). A hard guarantee requires client‑side pre‑send capture.
+Consequences: We add two safeguards the assistant controls (write-on-reply + pre-commit per-prompt enforcement). A hard guarantee requires client-side pre-send capture.
+
+### PADR-007: CHANGELOG enforcement modes (proposal)
+Status: Proposed
+Context: Auto-append adds concise Unreleased bullets. Sometimes governance changes occur but no bullets are generated (e.g., classification filters or no matching heuristic).
+Decision (pending): Consider tightening enforcement to hard-fail when auto-append adds nothing while governance-affecting files are staged.
+Options:
+- A) Soft warn (current): append if possible; otherwise require manual CHANGELOG edit; enforcer fails only when governance files staged and CHANGELOG not staged.
+- B) Hard fail: if governance files are staged and no new bullets were auto-appended, block commit until a bullet is added (either auto or manual).
+Consequences: Hard fail increases signal and consistency but may interrupt flow; Soft warn is gentler but risks omissions. Recommendation: pilot A→B once false positives are near-zero.
