@@ -1,3 +1,6 @@
+Date: 2025-11-02
+Index: 0025
+
 USER:
 add a fifth section to the roadmap's single backlog, defer, after done. in that new section, add your recommendation for bulletproof capture, and add deferral reason as: considering as out-of-scope at present. ensure this section gets properly referenced links automatically like the rest of the sections do.  
 

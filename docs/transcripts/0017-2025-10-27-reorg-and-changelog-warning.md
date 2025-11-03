@@ -1,3 +1,6 @@
+Date: 2025-10-27
+Index: 0017
+
 USER:
 Proceed with the docs/ai subfolder reorg now and fix all links (A). 
 keep as a warning >160

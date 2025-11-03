@@ -1,3 +1,6 @@
+Date: 2025-10-27
+Index: 0015
+
 USER:
 it's now 0013 and 0014 for two prior transcripts missed. this message right now will become 0015. so after this you will have 3 such files to do. please ensure all 3 are correctly identified and written.
 

@@ -10,6 +10,9 @@ All notable changes to PromptPilot are documented here. Follow Keep a Changelog.
 - Update Upgrades to prefer subtree and adjust commands; generalize agreements wording
 - Add Roadmap policy (no callous deletions; criteria to remove/move)
 - Add File-Structure guide and sync policy; add link audit tool and Runbook entry
+ - Transcripts: normalize filename dates to Agent State timezone; remove stray "-10-27-" slugs; add Date/Index headers and header-vs-filename validator
+ - Transcripts: generate 0000-INDEX.md grouped by date with index-only links
+ - Tools-Guide: switch to linked sections with readable paragraphs; auto-regenerate in pre-commit
 
 ## [0.1.0] - 2025-10-25
 - Initialize minimal agentic docs framework and transcript logging

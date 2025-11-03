@@ -1,3 +1,6 @@
+Date: 2025-10-25
+Index: 0007
+
 USER:
 i'm unsure, and have some concerns before proceeding. hold. 
 as i review the existing files, i see that sources.md is nearly identical duplicate of a subsection of agent-contract.md.  there's a small amount of extra info in sources. copy this disparity over to agent-contract.md. at this point it seems sources is 100% redundant, and thus confusing to keep. it seems it should eliminated. as well the root level README i think should include this content as well, at an appropriate position. i'd like a policy noted somewhere appropriate that will keep this root level readme updated, when ever the agent-contract source section on Instruction Sources & Precedence is modified. those sections should always match.  

@@ -1,3 +1,6 @@
+Date: 2025-10-24
+Index: 0005
+
 USER:
 I want to proceed with a subtree commit history. i imagine you can begin committing now as a single simple repo, and then later change up the git stuff appropriately to make it be appropriately included as a subtree instance into a scaffolded app. i just need stuff begin committing now. do a series of logical commits that makes sense for this project so far.
 

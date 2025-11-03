@@ -1,3 +1,6 @@
+Date: 2025-10-27
+Index: 0016
+
 USER:
 i generally agree with the high level intent: Confirm step for roadmap_ingest: avoids noisy auto-adds; keeps Roadmap curated. however i'm unsure what the low level impelementation would look like.    the following seems related, but i'm unsure: Wire roadmap_ingest.py into my turn-finalization to propose items automatically and apply after a quick confirm. that might be your low level implementation for this.  if so go ahead, if only so i can see it.
 
