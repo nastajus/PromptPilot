@@ -56,3 +56,13 @@ Options:
 - A) Soft warn (current): append if possible; otherwise require manual CHANGELOG edit; enforcer fails only when governance files staged and CHANGELOG not staged.
 - B) Hard fail: if governance files are staged and no new bullets were auto-appended, block commit until a bullet is added (either auto or manual).
 Consequences: Hard fail increases signal and consistency but may interrupt flow; Soft warn is gentler but risks omissions. Recommendation: pilot A→B once false positives are near-zero.
+
+### PADR-008: References for Roadmap vs Changelog heuristics
+Status: Accepted
+Context: Clarify distinctions and best practices for auto-capture rules.
+Decision: Track key references to inform heuristics and review.
+References:
+- Keep a Changelog (release notes concision and structure)
+- ADR best practices (what merits an ADR/PADR vs decision log versus changelog)
+- Product roadmap vs release notes (scope, audience, and criteria differences)
+Consequences: Shared understanding anchors criteria; reduces ambiguity in auto-classification.
