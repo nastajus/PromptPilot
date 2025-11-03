@@ -7,5 +7,6 @@
   "integration_strategy": "subtree",
   "status_with_every_reply": true,
   "auto_transcript_on_reply": true,
-  "show_turn_status": true
+  "show_turn_status": true,
+  "timezone": "America/Toronto"
 }

@@ -1,4 +1,8 @@
-"""Suggest the next transcript filename for today (timezone-aware)."""
+"""Suggest the next transcript filename for today (timezone-aware).
+
+Prefers timezone from Agent State (docs/ai/policy/agent_state.json -> timezone),
+then PROMPTPILOT_TZ, then local time.
+"""
 from pathlib import Path
 from datetime import datetime
 import json
@@ -11,14 +15,18 @@ except Exception:
 root = Path('docs/transcripts')
 
 def resolve_today():
-    tz = os.environ.get('PROMPTPILOT_TZ')
-    cfg = Path('docs/config.json')
-    if not tz and cfg.exists():
+    tz = None
+    # Agent State first
+    st_path = Path('docs/ai/policy/agent_state.json')
+    if st_path.exists():
         try:
-            data = json.loads(cfg.read_text(encoding='utf-8'))
+            data = json.loads(st_path.read_text(encoding='utf-8'))
             tz = data.get('timezone')
         except Exception:
             tz = None
+    # Env fallback
+    if not tz:
+        tz = os.environ.get('PROMPTPILOT_TZ')
     if tz and ZoneInfo:
         try:
             return datetime.now(ZoneInfo(tz)).strftime('%Y-%m-%d')

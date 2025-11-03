@@ -37,7 +37,7 @@ Single backlog: Now / Next / Later / Done.
  - ~~Auto-generate Tools-Guide from tool docstrings~~ (2025-10-27) [0021](transcripts/0021-2025-11-02-10-27-add-tool-docstrings.md)
 
 ## Defer
-- Bulletproof pre-send capture (client/editor hook) — reason: out-of-scope at present [0025](transcripts/0025-2025-11-03-defer-hard-capture.md)
+- Bulletproof pre-send capture (client/editor hook) — reason: out-of-scope at present [0025](transcripts/0025-2025-11-02-defer-hard-capture.md)
 ## Milestones (draft)
 - M1: Framework ready (Phase 1 complete)
 - M2: Placeholder Test Driver app created and driven end-to-end by PromptPilot (Phase 2 base)
