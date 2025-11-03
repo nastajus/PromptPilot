@@ -3,8 +3,10 @@
 Usage:
   python tools/add_learning.py --title "..." --notes "..." [--tags "a,b"] [--source transcripts/NNNN-YYYY-MM-DD-slug.md]
 
-Writes a dated entry at the top of the Entries section in
-docs/ai/records/Learning-Journal.md.
+Writes a dated entry using the journal format:
+  ## YYYY-MM-DD — Title
+  Tags: tag1, tag2 • [000x](transcripts/...)
+  - note bullet(s)
 """
 import argparse
 from datetime import datetime
@@ -15,19 +17,14 @@ JOURNAL = Path('docs/ai/records/Learning-Journal.md')
 
 def build_block(title: str, notes: str, tags: str | None, source: str | None) -> str:
     date = datetime.now().strftime('%Y-%m-%d')
-    lines = [
-        f"Date: {date}",
-        f"Title: {title}",
-        f"Tags: {tags or ''}",
-    ]
+    lines = [f"## {date} — {title}"]
+    tag_text = tags or ''
     if source:
-        # Convert to index-only display if possible
         name = Path(source).name
         idx = name.split('-', 1)[0] if '-' in name else name
-        lines.append(f"Source: [{idx}]({source})")
+        lines.append(f"Tags: {tag_text} • [{idx}]({source})")
     else:
-        lines.append("Source: ")
-    lines.append("Notes:")
+        lines.append(f"Tags: {tag_text}")
     for b in notes.strip().split('\n'):
         b = b.strip()
         if not b:
@@ -59,4 +56,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-
