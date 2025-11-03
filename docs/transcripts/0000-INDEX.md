@@ -44,4 +44,5 @@ Grouped summaries by date.
 - [0029](transcripts/0029-2025-11-03-tools-format-transcripts-index-and-logs.md) — Tools format transcripts index and logs
 - [0030](transcripts/0030-2025-11-03-backfill-summary-and-docstrings.md) — Backfill Summary and docstrings
 - [0031](transcripts/0031-2025-11-03-turn-status-and-adr-reading.md) — Turn Status and ADR Reading
+- [0032](transcripts/0032-2025-11-03-learning-journal-separation.md) — Separate learnings from PADRs; add Learning-Journal
 
