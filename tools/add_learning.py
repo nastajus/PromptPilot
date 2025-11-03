@@ -1,28 +1,34 @@
-"""Append a Learning entry to the Learning Journal.
+﻿"""Append a Learning entry to the Learning Journal.
 
 Usage:
   python tools/add_learning.py --title "..." --notes "..." [--tags "a,b"] [--source transcripts/NNNN-YYYY-MM-DD-slug.md]
 
-Writes a dated entry using the journal format:
-  ## YYYY-MM-DD — Title
+Writes a dated entry grouped by date with LJ index:
+  ## YYYY-MM-DD
+  ### [LJ-001] Title
   Tags: tag1, tag2 • [000x](transcripts/...)
   - note bullet(s)
 """
 import argparse
+import re
 from datetime import datetime
 from pathlib import Path
 
 JOURNAL = Path('docs/ai/records/Learning-Journal.md')
 
 
-def build_block(title: str, notes: str, tags: str | None, source: str | None) -> str:
-    date = datetime.now().strftime('%Y-%m-%d')
-    lines = [f"## {date} — {title}"]
+def next_lj_index(text: str) -> int:
+    nums = [int(m.group(1)) for m in re.finditer(r"^### \[LJ-(\d+)\]", text, flags=re.M)]
+    return (max(nums) + 1) if nums else 1
+
+
+def build_block(idx: int, title: str, notes: str, tags: str | None, source: str | None) -> str:
+    lines = [f"### [LJ-{idx:03d}] {title}"]
     tag_text = tags or ''
     if source:
         name = Path(source).name
-        idx = name.split('-', 1)[0] if '-' in name else name
-        lines.append(f"Tags: {tag_text} • [{idx}]({source})")
+        sidx = name.split('-', 1)[0] if '-' in name else name
+        lines.append(f"Tags: {tag_text} • [{sidx}]({source})")
     else:
         lines.append(f"Tags: {tag_text}")
     for b in notes.strip().split('\n'):
@@ -34,6 +40,23 @@ def build_block(title: str, notes: str, tags: str | None, source: str | None) ->
     return "\n".join(lines)
 
 
+def insert_under_date(text: str, date: str, block: str) -> str:
+    # Ensure Entries marker
+    if '\nEntries\n' not in text:
+        text = text.rstrip() + '\n\nEntries\n\n'
+    # Ensure date header exists
+    date_header = f"## {date}\n"
+    if date_header not in text:
+        text = text.replace('Entries\n', 'Entries\n\n' + date_header + '\n', 1)
+    # Insert block at end of date section
+    head, tail = text.split(date_header, 1)
+    if '\n## ' in tail:
+        sect, rest = tail.split('\n## ', 1)
+        return head + date_header + sect.rstrip() + '\n\n' + block + '\n## ' + rest
+    else:
+        return head + date_header + tail.rstrip() + '\n\n' + block + '\n'
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--title', required=True)
@@ -43,13 +66,10 @@ def main():
     args = ap.parse_args()
 
     text = JOURNAL.read_text(encoding='utf-8')
-    block = build_block(args.title, args.notes, args.tags, args.source)
-    marker = '\nEntries\n\n'
-    if marker in text:
-        head, tail = text.split(marker, 1)
-        new = head + marker + block + tail
-    else:
-        new = text.rstrip() + '\n\n' + block
+    date = datetime.now().strftime('%Y-%m-%d')
+    idx = next_lj_index(text)
+    block = build_block(idx, args.title, args.notes, args.tags, args.source)
+    new = insert_under_date(text, date, block)
     JOURNAL.write_text(new, encoding='utf-8')
     print('Added learning to journal')
 
