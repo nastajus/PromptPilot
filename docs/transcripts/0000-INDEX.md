@@ -47,4 +47,5 @@ Grouped summaries by date.
 - [0032](transcripts/0032-2025-11-03-learning-journal-separation.md) — Separate learnings from PADRs; add Learning-Journal
 - [0033](transcripts/0033-2025-11-03-why-0032-missed-and-0033.md) — Why 0032 missed and backfill 0032/0033
 - [0034](transcripts/0034-2025-11-03-learning-format-and-policy-clarification.md) — Learning Journal format and policy clarification
+- [0035](transcripts/0035-2025-11-03-learning-journal-grouping-and-presend-tool.md) — Learning Journal grouping and pre-send tool
 
