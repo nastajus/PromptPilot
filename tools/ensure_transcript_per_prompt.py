@@ -12,4 +12,10 @@ def main():
 
 if __name__ == '__main__':
     main()
+"""
+Pre-commit enforcement: one prompt → one transcript file.
 
+Ensures that each commit adds at least one new file under `docs/transcripts/`.
+Prevents accidental loss of prompt history by blocking commits with no
+new transcript files.
+"""

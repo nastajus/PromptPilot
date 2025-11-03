@@ -34,3 +34,10 @@ def main():
 
 if __name__ == '__main__':
     main()
+"""
+Pre-commit enforcement for CHANGELOG updates.
+
+If governance docs are staged, require `docs/CHANGELOG.md` to be staged too.
+Warn (non-blocking) if Unreleased bullets exceed ~160 chars to encourage
+concise entries.
+"""

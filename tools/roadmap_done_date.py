@@ -27,4 +27,9 @@ for line in content:
 
 ROADMAP.write_text("\n".join(out) + "\n", encoding='utf-8')
 print('Updated Done dates where missing to', today)
+"""
+Append missing completion dates to Roadmap Done items.
 
+Edits `docs/Roadmap.md` and adds `(YYYY-MM-DD)` to any Done entries lacking
+a date, preserving existing transcript links.
+"""

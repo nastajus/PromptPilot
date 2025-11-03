@@ -70,3 +70,10 @@ def main():
 
 if __name__ == "__main__":
     main()
+"""
+Transcript exporter to DOCX with left/right alignment.
+
+Reads transcript Markdown files (alternating USER/ASSISTANT blocks) and
+writes .docx files with role-aligned paragraphs for easier reading.
+Usage: `python tools/export_transcripts.py <src_dir> <out_dir>`
+"""

@@ -34,4 +34,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+"""
+Curated README link audit.
 
+Reports `docs/*.md` (excluding transcripts) that are not linked from
+README's File Map. Helps keep top-level navigation curated yet consistent.
+"""

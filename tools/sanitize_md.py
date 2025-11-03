@@ -31,4 +31,9 @@ def main():
 
 if __name__ == '__main__':
     main()
+"""
+Normalize problematic Unicode punctuation in Markdown files.
 
+Replaces smart quotes/dashes/ellipsis/nbsp with ASCII equivalents to avoid
+formatting artifacts across platforms.
+"""

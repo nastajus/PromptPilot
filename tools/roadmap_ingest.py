@@ -2,7 +2,13 @@ import sys
 import re
 from pathlib import Path
 
-# Heuristic prompt → roadmap entry suggester (prints suggested section + title)
+"""
+Heuristic prompt → Roadmap entry suggester.
+
+Reads a prompt (stdin), classifies a section (Now/Next/Later), suggests a
+short title, and prints a ready `roadmap_propose_and_apply.py` command
+to insert the item with the correct transcript link.
+"""
 
 GOV_HINTS = (
     'agent-contract', 'playbooks', 'working-agreements', 'policy-handbook',

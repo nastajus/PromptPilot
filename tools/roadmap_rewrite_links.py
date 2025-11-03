@@ -11,4 +11,9 @@ text = re.sub(r"\[src:\s*(transcripts/(\d{4})-[^)]+)\]", r"[\2](\1)", text)
 
 ROADMAP.write_text(text, encoding='utf-8')
 print('Rewrote roadmap links to index-only labels')
+"""
+Rewrite Roadmap source links to index-only display.
 
+Converts verbose `[src: transcripts/0001-...]` style to `[0001](transcripts/0001-...)`
+for cleaner, uniform Roadmap items.
+"""

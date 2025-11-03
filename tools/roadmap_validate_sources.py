@@ -25,4 +25,9 @@ if issues:
         print(f" - {sec}: {item}")
     sys.exit(1)
 print('All roadmap items include [src:] links.')
+"""
+Validate that each Roadmap item has a transcript link.
 
+Scans `docs/Roadmap.md` and ensures items under Now/Next/Later/Done include
+a transcript link. Designed to work with index-only label `[000x](transcripts/...)`.
+"""

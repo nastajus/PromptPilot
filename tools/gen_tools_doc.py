@@ -32,4 +32,9 @@ def main():
 
 if __name__ == '__main__':
     main()
+"""
+Generate docs/Tools-Guide.md from module-level docstrings.
 
+Scans `tools/` for Python files and extracts the first module docstring or
+top comment to produce a human-facing summary of utilities.
+"""

@@ -78,4 +78,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+"""
+Sync PromptPilot into an app's vendored instance (`app/framework/`).
 
+Copies selected files from this repo into a target instance with `--apply`
+or prints planned changes in dry-run mode. Used when not using git subtree.
+"""
