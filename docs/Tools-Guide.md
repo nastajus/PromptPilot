@@ -1,42 +1,146 @@
 # Tools Guide
 
-List of helper scripts under `tools/`.
+Human-facing reference for scripts in `tools/`. Each item links directly to the source file.
 
-- `agent_state.py` — Agent State toggles manager.
+## [agent_state.py](../tools/agent_state.py)
+
+Agent State toggles manager.
 
 Reads/writes `docs/ai/policy/agent_state.json` and prints or updates
 toggle values that control assistant behaviors (e.g., auto_propose_roadmap,
 transcript enforcement, status printing).
-- `changelog_suggest.py` — CHANGELOG bullet suggester.
+
+## [changelog_suggest.py](../tools/changelog_suggest.py)
+
+CHANGELOG bullet suggester.
 
 Examines staged files (via `git diff --cached --name-only`) and prints
 concise Unreleased bullet suggestions to help maintain `docs/CHANGELOG.md`.
 Intended as a writing aid, not an enforcer.
-- `ensure_changelog_updated.py` — Pre-commit enforcement for CHANGELOG updates.
+
+## [ensure_changelog_updated.py](../tools/ensure_changelog_updated.py)
+
+Pre-commit enforcement for CHANGELOG updates.
 
 If governance docs are staged, require `docs/CHANGELOG.md` to be staged too.
 Warn (non-blocking) if Unreleased bullets exceed ~160 chars.
-- `ensure_transcript_per_prompt.py` — Pre-commit enforcement: one prompt → one transcript file.
-- `ensure_transcript_today.py` — Legacy pre-commit check: transcript for today's date (superseded).
-- `export_transcripts.py` — Transcript exporter to DOCX with left/right alignment.
+
+## [ensure_transcript_per_prompt.py](../tools/ensure_transcript_per_prompt.py)
+
+Pre-commit enforcement: one prompt → one transcript file.
+
+## [ensure_transcript_today.py](../tools/ensure_transcript_today.py)
+
+Legacy pre-commit check: transcript for today's date (superseded).
+
+## [export_transcripts.py](../tools/export_transcripts.py)
+
+Transcript exporter to DOCX with left/right alignment.
 
 Reads transcript Markdown files (alternating USER/ASSISTANT blocks) and
 writes .docx files with role-aligned paragraphs for easier reading.
-- `gen_tools_doc.py` — No description available.
-- `link_audit.py` — No description available.
-- `next_transcript_name.py` — Suggest the next transcript filename for today (timezone-aware).
-- `normalize_transcript_dates.py` — Normalize transcript filenames' dates based on file modification date.
 
-Renames docs/transcripts/NNNN-YYYY-MM-DD-slug.md to use the file's local
-modification date (YYYY-MM-DD). Updates references across docs/ accordingly.
-Use --min-index to limit renames to indices >= value.
-- `ref_link_audit.py` — In-document reference link audit with anchor support.
-- `roadmap_done_date.py` — Append missing `(YYYY-MM-DD)` dates to Done items in docs/Roadmap.md.
-- `roadmap_ingest.py` — No description available.
-- `roadmap_propose_and_apply.py` — No description available.
-- `roadmap_rewrite_links.py` — No description available.
-- `roadmap_validate_sources.py` — Validate that each Roadmap item has a transcript link.
-- `sanitize_md.py` — Normalize problematic Unicode punctuation in Markdown files.
-- `scaffold_app.py` — No description available.
-- `suggest_padr.py` — No description available.
-- `sync_instance.py` — No description available.
+## [fix_transcript_double_date.py](../tools/fix_transcript_double_date.py)
+
+Fix transcript filenames that include an accidental extra "-10-27-" segment
+in the slug (e.g., 0019-2025-11-02-10-27-auto-propose.md -> 0019-2025-11-02-auto-propose.md).
+
+Also updates references across docs/ to the new path.
+
+## [gen_tools_doc.py](../tools/gen_tools_doc.py)
+
+No description available.
+
+## [gen_transcripts_index.py](../tools/gen_transcripts_index.py)
+
+Generate docs/transcripts/0000-INDEX.md grouped by date with index-only links.
+
+Each date section lists items as: - [NNNN](transcripts/NNNN-YYYY-MM-DD-slug.md) — slug
+
+## [link_audit.py](../tools/link_audit.py)
+
+No description available.
+
+## [next_transcript_name.py](../tools/next_transcript_name.py)
+
+Suggest the next transcript filename for today (timezone-aware).
+
+Prefers timezone from Agent State (docs/ai/policy/agent_state.json -> timezone),
+then PROMPTPILOT_TZ, then local time.
+
+## [normalize_transcript_dates.py](../tools/normalize_transcript_dates.py)
+
+Normalize transcript filenames' dates based on file modification date
+interpreted in the configured timezone.
+
+Reads timezone from Agent State (docs/ai/policy/agent_state.json -> timezone),
+falling back to PROMPTPILOT_TZ, then local time. Renames
+docs/transcripts/NNNN-YYYY-MM-DD-slug.md to use the computed date and updates
+references across docs/. Use --min-index to limit renames to indices >= value.
+
+## [ref_link_audit.py](../tools/ref_link_audit.py)
+
+In-document reference link audit with anchor support.
+
+## [roadmap_done_date.py](../tools/roadmap_done_date.py)
+
+Append missing `(YYYY-MM-DD)` dates to Done items in docs/Roadmap.md.
+
+## [roadmap_ingest.py](../tools/roadmap_ingest.py)
+
+No description available.
+
+## [roadmap_propose_and_apply.py](../tools/roadmap_propose_and_apply.py)
+
+No description available.
+
+## [roadmap_rewrite_links.py](../tools/roadmap_rewrite_links.py)
+
+No description available.
+
+## [roadmap_validate_sources.py](../tools/roadmap_validate_sources.py)
+
+Validate that each Roadmap item has a transcript link.
+
+## [sanitize_md.py](../tools/sanitize_md.py)
+
+Normalize problematic Unicode punctuation in Markdown files.
+
+## [scaffold_app.py](../tools/scaffold_app.py)
+
+No description available.
+
+## [suggest_padr.py](../tools/suggest_padr.py)
+
+No description available.
+
+## [sync_instance.py](../tools/sync_instance.py)
+
+No description available.
+
+## [transcripts_add_headers.py](../tools/transcripts_add_headers.py)
+
+Backfill and enforce a minimal header for transcripts.
+
+Adds (if missing) at the very top of each transcript:
+
+  Date: YYYY-MM-DD
+  Index: NNNN
+
+The date and index are derived from the filename `NNNN-YYYY-MM-DD-...md`.
+Existing content is preserved below a blank line.
+
+## [validate_transcript_dates.py](../tools/validate_transcript_dates.py)
+
+Validate that transcript filename dates match header dates (if present).
+
+For each docs/transcripts/NNNN-YYYY-MM-DD-*.md, this checks the first ~30 lines
+for a header date like one of:
+  - Date: YYYY-MM-DD
+  - DATE: YYYY-MM-DD
+  - Timestamp: YYYY-MM-DD ...
+
+If a header date is present and the filename's YYYY-MM-DD differs, prints an
+error and returns non-zero. If no header date is present, the file is skipped
+without error (opt-in behavior to avoid blocking older transcripts).
+
