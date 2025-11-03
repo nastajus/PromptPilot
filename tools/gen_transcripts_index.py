@@ -27,7 +27,7 @@ def main():
         try:
             lines = p.read_text(encoding='utf-8').splitlines()
             for ln in lines[:10]:
-                if ln.lower().startswith('title:') or ln.lower().startswith('summary:'):
+                if ln.lower().startswith('summary:') or ln.lower().startswith('title:'):
                     title = ln.split(':', 1)[1].strip()
                     break
         except Exception:

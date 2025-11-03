@@ -50,9 +50,4 @@ for p in root.glob('*.md'):
             pass
 
 print(f"{max_idx+1:04d}-{today}-<slug>.md")
-"""
-Suggest the next transcript filename for today.
-
-Honors timezone via `PROMPTPILOT_TZ` or `docs/config.json` (if present),
-then prints `NNNN-YYYY-MM-DD-<slug>.md` with the next index.
-"""
+ 

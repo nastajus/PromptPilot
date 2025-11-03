@@ -47,15 +47,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-"""
-Agent State toggles manager.
-
-Reads/writes `docs/ai/policy/agent_state.json` and prints or updates
-toggle values that control assistant behaviors (e.g., auto_propose_roadmap,
-transcript enforcement, status printing). Use:
-
-- Print: `python tools/agent_state.py --print`
-- Set:   `python tools/agent_state.py --set <KEY> <VALUE>`
-
-Values parse booleans (true/false) and integers; everything else stays string.
-"""
