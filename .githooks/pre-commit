@@ -16,3 +16,7 @@ $PY tools/ensure_changelog_updated.py || exit $?
 $PY tools/gen_tools_doc.py && git add docs/Tools-Guide.md
 exit 0
 
+
+# transcripts: add headers and index
+ tools/transcripts_add_headers.py
+ tools/gen_transcripts_index.py && git add docs/transcripts/0000-INDEX.md
