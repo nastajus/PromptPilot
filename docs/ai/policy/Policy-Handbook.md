@@ -9,6 +9,7 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Include an optional "Actions" section listing concrete steps/commits/commands.
  - Export guidance: see [Runbook](process/Runbook.md).
  - Timezone/date: transcript filenames should use the user's local timezone. Configure via [Config](policy/Config.md) or `PROMPTPILOT_TZ`; see tooling notes.
+ - If `auto_transcript_on_reply` is true in Agent State, the assistant writes a new transcript file at the start of each reply before taking further actions.
 
 ## Changelog
 - Every framework change updates [CHANGELOG](../CHANGELOG.md) under Unreleased with a concise bullet.

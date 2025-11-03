@@ -10,6 +10,7 @@ Current toggles
 - records_mode: papr_for_promptpilot_and_adr_for_app (routing planned via roles)
 - integration_strategy: subtree (preferred)
 - status_with_every_reply: when true, assistant prints agent:status after each reply
+ - auto_transcript_on_reply: when true, assistant writes a transcript file at the start of each reply
 
 Invocation in chat
 - Type "agent:status" to have the assistant print a summary of current toggles (it reads agent_state.json).
