@@ -1,5 +1,5 @@
-import argparse
 """Scaffold a minimal app skeleton (app/index.html)."""
+import argparse
 from pathlib import Path
 
 TEMPLATE_INDEX = """<!doctype html>
@@ -35,9 +35,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-"""
-Scaffold a minimal app skeleton.
-
-Creates `app/index.html` with a simple Hello World page under the target
-directory. Usage: `python tools/scaffold_app.py <target>`
-"""

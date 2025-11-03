@@ -1,4 +1,8 @@
-"""Validate that each Roadmap item has a transcript link."""
+"""Validate that each Roadmap item has a transcript link.
+
+Accepts index-only labels like `[0001](transcripts/0001-...)` and does not
+require the old `[src: ...]` format.
+"""
 from pathlib import Path
 import re
 import sys
@@ -17,18 +21,14 @@ for line in text.splitlines():
                 break
         continue
     if current and line.strip().startswith('- '):
-        if '[src:' not in line:
-            issues.append((current, line.strip()))
+        ls = line.strip()
+        has_index_link = bool(re.search(r"\[(\d{4})\]\(transcripts/\1-", ls))
+        if not has_index_link:
+            issues.append((current, ls))
 
 if issues:
     print('Roadmap items missing [src:] transcript link:')
     for sec, item in issues:
         print(f" - {sec}: {item}")
     sys.exit(1)
-print('All roadmap items include [src:] links.')
-"""
-Validate that each Roadmap item has a transcript link.
-
-Scans `docs/Roadmap.md` and ensures items under Now/Next/Later/Done include
-a transcript link. Designed to work with index-only label `[000x](transcripts/...)`.
-"""
+print('All roadmap items include transcript index links.')

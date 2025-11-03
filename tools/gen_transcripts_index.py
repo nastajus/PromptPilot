@@ -22,13 +22,24 @@ def main():
         idx = parts[0]
         date = f"{parts[1]}-{parts[2]}-{parts[3]}"
         slug = parts[4] if len(parts) >= 5 else ''
-        by_date[date].append((idx, p.name, slug))
+        # Try to read Title header
+        title = ''
+        try:
+            lines = p.read_text(encoding='utf-8').splitlines()
+            for ln in lines[:10]:
+                if ln.lower().startswith('title:') or ln.lower().startswith('summary:'):
+                    title = ln.split(':', 1)[1].strip()
+                    break
+        except Exception:
+            pass
+        display = title or slug
+        by_date[date].append((idx, p.name, display))
 
     lines = ["# Transcript Index", "", "Grouped summaries by date.", ""]
     for date in sorted(by_date.keys()):
         lines.append(f"## {date}")
-        for idx, fname, slug in by_date[date]:
-            lines.append(f"- [{idx}](transcripts/{fname}) — {slug}")
+        for idx, fname, display in by_date[date]:
+            lines.append(f"- [{idx}](transcripts/{fname}) — {display}")
         lines.append("")
 
     OUT.write_text("\n".join(lines) + "\n", encoding='utf-8')
@@ -37,4 +48,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-

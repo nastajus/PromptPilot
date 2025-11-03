@@ -25,7 +25,7 @@ def ensure_unreleased_section(txt: str) -> str:
     return txt.replace('\n# Changelog\n', '\n# Changelog\n\n## [Unreleased]\n', 1)
 
 
-def append_bullets(txt: str, bullets: list[str]) -> str:
+def append_bullets(txt: str, bullets: list[str], source_link: str | None) -> str:
     lines = txt.splitlines()
     out = []
     inserted = False
@@ -37,6 +37,8 @@ def append_bullets(txt: str, bullets: list[str]) -> str:
             for b in bullets:
                 if b not in txt:
                     out.append(f"- {b}")
+            if source_link:
+                out.append(f"- Source: {source_link}")
             inserted = True
         i += 1
     if not inserted:
@@ -46,12 +48,28 @@ def append_bullets(txt: str, bullets: list[str]) -> str:
         for b in bullets:
             if b not in txt:
                 out.append(f"- {b}")
+        if source_link:
+            out.append(f"- Source: {source_link}")
     return "\n".join(out) + "\n"
 
 
 def main():
     files = staged_files()
     bullets = []
+    # Find newly added transcript to use as source link (highest index wins if multiple)
+    tx_files = [f for f in files if f.startswith('docs/transcripts/')]
+    source_link = None
+    if tx_files:
+        def idx_of(path: str) -> int:
+            name = Path(path).name
+            try:
+                return int(name.split('-', 1)[0])
+            except Exception:
+                return -1
+        tx = max(tx_files, key=idx_of)
+        name = Path(tx).name
+        idx = name.split('-', 1)[0]
+        source_link = f"[{idx}](transcripts/{name})"
     if any(f.startswith('docs/transcripts/') or ('transcript' in f and f.startswith('tools/')) for f in files):
         bullets.append('Transcripts: headers/validator/index and date normalization updates')
     if any(f.endswith('gen_tools_doc.py') or f == 'docs/Tools-Guide.md' for f in files):
@@ -62,7 +80,7 @@ def main():
         return
     txt = CL.read_text(encoding='utf-8')
     txt = ensure_unreleased_section(txt)
-    new_txt = append_bullets(txt, bullets)
+    new_txt = append_bullets(txt, bullets, source_link)
     if new_txt != txt:
         CL.write_text(new_txt, encoding='utf-8')
         print('CHANGELOG: appended bullets under Unreleased')
@@ -72,4 +90,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-

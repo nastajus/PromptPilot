@@ -1,6 +1,6 @@
+"""Suggest a PAPR stub for governance-impacting changes (staged files)."""
 import subprocess
 import sys
-"""Suggest a PAPR stub for governance-impacting changes (staged files)."""
 from pathlib import Path
 
 TEMPLATE = """
@@ -37,9 +37,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-"""
-Suggest a PAPR stub for governance-impacting changes.
-
-Inspects staged files for changes to governance triggers and prints a
-template stub to append into `docs/ai/records/Architecture.md`.
-"""
