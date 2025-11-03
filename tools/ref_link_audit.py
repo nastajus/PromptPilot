@@ -53,10 +53,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-"""
-In-document reference link audit.
-
-Ensures Markdown references to `.md` files inside `docs/` are clickable
-links `[text](path)` rather than bare tokens, and ignores code fences.
-Accepts anchors in link targets.
-"""
