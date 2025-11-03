@@ -30,7 +30,7 @@ def find_unlinked_md_references(path: Path):
                 # also try repo-root relative
                 candidate2 = Path(token).resolve()
                 if not candidate2.exists():
-                    # token does not exist in repo; treat as external/example → ignore
+                    # token does not exist in repo; treat as external/example and ignore
                     continue
             unlinked.append((i, token))
     return unlinked
