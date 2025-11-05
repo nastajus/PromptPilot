@@ -52,7 +52,7 @@ new transcript files.
 
 Ensure transcript files include required sections.
 
-Required h2 sections:
+Required level-3 sections:
 - ### Prompt Summary
 - ### Actions Summary
 - ### User Prompt (verbatim)
