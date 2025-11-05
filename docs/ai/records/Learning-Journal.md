@@ -28,7 +28,7 @@ Tags: transcripts, hooks, tooling • [0029](../../transcripts/0029-2025-11-03-t
 
 ### [LJ-002] One transcript per prompt vs multi-action replies
 Tags: transcripts, policy • [0030](../../transcripts/0030-2025-11-03-backfill-summary-and-docstrings.md)
-- A single prompt can trigger multiple actions; policy is one prompt → one transcript file.
+- A single prompt can trigger multiple actions; policy is one prompt -> one transcript file.
 - Enforcer checks commits, not reply actions; policy docs must be precise to avoid confusion.
 
 ### [LJ-003] Why 0032 was missed

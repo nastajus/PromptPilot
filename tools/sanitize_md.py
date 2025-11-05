@@ -5,6 +5,9 @@ import sys
 REPLACEMENTS = {
     '\u2018': "'", '\u2019': "'", '\u201c': '"', '\u201d': '"',
     '\u2013': '-', '\u2014': '-', '\u2026': '...', '\u00a0': ' ',
+    '\u2192': '->',  # right arrow
+    '\ufffd': '',    # replacement character
+    '\u001a': '',    # SUB control char
 }
 
 def sanitize_path(p: Path):

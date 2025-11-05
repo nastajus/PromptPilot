@@ -9,8 +9,8 @@
 ## Areas & Shorthand
 - Two areas when embedded in an app (via subtree or submodule): `framework/` (this repo) and the application repo.
 - Prompt prefixes:
-  - `[fw]` → framework changes
-  - `[app]` → application changes
+  - `[fw]` -> framework changes
+  - `[app]` -> application changes
 - Auto-inference: If the prompt references `framework/` paths, guardrails, playbooks, or agent docs, assume framework. If it references app files/features, assume app. If ambiguous, ask.
 
 ## Change Classification
@@ -46,6 +46,6 @@
 - Any structural change to directories or key files must update that document in the same commit.
 
 ## Document Routing (summary)
-- Feature/refactor: Playbook → Roadmap tick, Architecture if design changed, Changelog on release
-- Bug: Playbook → Transcript + Decision-Log (root cause), Changelog on fix
+- Feature/refactor: Playbook -> Roadmap tick, Architecture if design changed, Changelog on release
+- Bug: Playbook -> Transcript + Decision-Log (root cause), Changelog on fix
 - Docs-only: Update relevant file(s); note in transcript

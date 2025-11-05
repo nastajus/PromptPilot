@@ -52,12 +52,12 @@ Upgrade choices for `app/framework/`:
 
 ## Prompt Shorthand & Auto-Routing
 - Shorthand prefixes:
-  - `[fw]` → target framework (this submodule)
-  - `[app]` → target application repo
+  - `[fw]` -> target framework (this submodule)
+  - `[app]` -> target application repo
 - Auto-inference rules (if no prefix):
-  - If prompt names any `framework/` path or mentions agent docs/playbooks/contract → framework
-  - If prompt names app files/paths, features, or UI changes → app
-  - If ambiguous → agent asks to clarify
+  - If prompt names any `framework/` path or mentions agent docs/playbooks/contract -> framework
+  - If prompt names app files/paths, features, or UI changes -> app
+  - If ambiguous -> agent asks to clarify
 
 ## Commit Message Conventions
 - Use conventional commits plus area tag:
