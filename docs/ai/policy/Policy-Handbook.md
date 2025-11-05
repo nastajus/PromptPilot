@@ -14,7 +14,7 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 ## Chat UX
 - If `show_turn_status` is true in Agent State, the assistant appends a one-line turn footer to each reply:
   - `Turn Status: complete` when transcript is written and planned actions succeeded
-  - `Turn Status: incomplete – reason` when something deferred or blocked
+  - `Turn Status: incomplete - reason` when something deferred or blocked
 
 ## Changelog
 - Every framework change updates [CHANGELOG](../CHANGELOG.md) under Unreleased with a concise bullet.

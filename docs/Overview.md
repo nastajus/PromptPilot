@@ -1,7 +1,7 @@
 ﻿# Project Overview
 
 ## Vision
-PromptPilot is a compact, practical framework assisting software development as a wellâ€‘behaved companion: collaborate with an AI coding agent from inception to release and maintenance, minimizing manual coding while keeping decisions traceable and process light.
+PromptPilot is a compact, practical framework assisting software development as a wellâ€'behaved companion: collaborate with an AI coding agent from inception to release and maintenance, minimizing manual coding while keeping decisions traceable and process light.
 
 ## Goals
 - Rigorously define AI behavior so outcomes are reliable and auditable
@@ -16,7 +16,7 @@ PromptPilot is a compact, practical framework assisting software development as 
 
 ## Dual Intent
 - PromptPilot: governs, filters, and guides prompting behaviors, enforcing consistent process, policy, and traceability.
-- Consumer App(s): any software project created under PromptPilot's guidance (UI/CLI/services, etc.); PromptPilot aims to keep creation wellâ€‘controlled and repeatable regardless of stack.
+- Consumer App(s): any software project created under PromptPilot's guidance (UI/CLI/services, etc.); PromptPilot aims to keep creation wellâ€'controlled and repeatable regardless of stack.
 
 ## Orientation
 - What PromptPilot governs: AI behavior, process flow, and decision traceability via a lean set of controls.
@@ -38,8 +38,8 @@ PromptPilot is a compact, practical framework assisting software development as 
 ## Success Metrics (initial)
 - Governance footprint: number of policy docs and average edits per change (lower is better without losing clarity)
 - Policy adherence rate: percentage of changes that pass playbook/contract checks without rework
-- Traceability completeness: prompt â†’ ADR/Decision â†’ commit(s) â†’ changelog â†’ roadmap link
-- ADR latency: time from impactful change to miniâ€‘ADR capture
+- Traceability completeness: prompt â†' ADR/Decision â†' commit(s) â†' changelog â†' roadmap link
+- ADR latency: time from impactful change to miniâ€'ADR capture
 - Upgrade lead time: time to propagate a framework change to an app instance
 - User effort: average prompts per completed change (optimize for fewer, clearer prompts)
 
@@ -49,8 +49,8 @@ PromptPilot is a compact, practical framework assisting software development as 
 - Phase 3: build a sample application using this framework
 
 Phases 2 and 3 overlap: prioritize establishing a stable upgrade path (Phase 2) while beginning feasibility work on the sample application (Phase 3). Options:
-- Sequentialâ€‘first: complete upgrade flow endâ€‘toâ€‘end before broader app work.
-- Parallelâ€‘light: stabilize core upgrade steps, then proceed with app MVP while refining lessâ€‘critical upgrade edges.
+- Sequentialâ€'first: complete upgrade flow endâ€'toâ€'end before broader app work.
+- Parallelâ€'light: stabilize core upgrade steps, then proceed with app MVP while refining lessâ€'critical upgrade edges.
 
 ## Automation Goals
 - Deduce and record Roadmap items from prompts (with confirm step).

@@ -83,7 +83,7 @@ No description available.
 
 Generate docs/transcripts/0000-INDEX.md grouped by date with index-only links.
 
-Each date section lists items as: - [NNNN](transcripts/NNNN-YYYY-MM-DD-slug.md) — slug
+Each date section lists items as: - [NNNN](transcripts/NNNN-YYYY-MM-DD-slug.md) - slug
 
 ## [link_audit.py](../tools/link_audit.py)
 
