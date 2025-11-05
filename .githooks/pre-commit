@@ -22,3 +22,6 @@ exit 0
 # transcripts: add headers and index
  tools/transcripts_add_headers.py
  tools/gen_transcripts_index.py && git add docs/transcripts/0000-INDEX.md
+
+# transcript sections structure
+ tools/ensure_transcript_sections.py && git add docs/transcripts/*.md
