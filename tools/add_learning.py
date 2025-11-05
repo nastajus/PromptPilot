@@ -13,6 +13,7 @@ import argparse
 import re
 from datetime import datetime
 from pathlib import Path
+from tools.mentions_util import apply_policy
 
 JOURNAL = Path('docs/ai/records/Learning-Journal.md')
 
@@ -62,13 +63,22 @@ def main():
     ap.add_argument('--title', required=True)
     ap.add_argument('--notes', required=True)
     ap.add_argument('--tags')
-    ap.add_argument('--source')
+    ap.add_argument('--source', action='append', help='May be repeated to include multiple transcript paths')
     args = ap.parse_args()
 
     text = JOURNAL.read_text(encoding='utf-8')
     date = datetime.now().strftime('%Y-%m-%d')
     idx = next_lj_index(text)
-    block = build_block(idx, args.title, args.notes, args.tags, args.source)
+    sources = args.source or []
+    selected = apply_policy(sources)
+    src_text = []
+    for s in selected:
+        name = Path(s).name
+        sidx = name.split('-', 1)[0] if '-' in name else name
+        src_text.append(f"[{sidx}]({s})")
+    if src_text:
+        args.notes = "Sources: " + " ".join(src_text) + "\n" + args.notes
+    block = build_block(idx, args.title, args.notes, args.tags, None)
     new = insert_under_date(text, date, block)
     JOURNAL.write_text(new, encoding='utf-8')
     print('Added learning to journal')

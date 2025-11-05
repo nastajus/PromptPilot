@@ -4,13 +4,7 @@ Human-facing reference for scripts in `tools/`. Each item links directly to the 
 
 ## [add_learning.py](../tools/add_learning.py)
 
-Append a Learning entry to the Learning Journal.
-
-Usage:
-  python tools/add_learning.py --title "..." --notes "..." [--tags "a,b"] [--source transcripts/NNNN-YYYY-MM-DD-slug.md]
-
-Writes a dated entry at the top of the Entries section in
-docs/ai/records/Learning-Journal.md.
+No description available.
 
 ## [agent_state.py](../tools/agent_state.py)
 
@@ -54,6 +48,17 @@ Ensures that each commit adds at least one new file under `docs/transcripts/`.
 Prevents accidental loss of prompt history by blocking commits with no
 new transcript files.
 
+## [ensure_transcript_sections.py](../tools/ensure_transcript_sections.py)
+
+Ensure transcript files include required sections.
+
+Required h2 sections:
+- ### Prompt Summary
+- ### Actions Summary
+- ### User Prompt (verbatim)
+
+If missing, append placeholders to the end of the file so authors can fill in.
+
 ## [ensure_transcript_today.py](../tools/ensure_transcript_today.py)
 
 Legacy pre-commit check: transcript for today's date (superseded).
@@ -83,7 +88,7 @@ No description available.
 
 Generate docs/transcripts/0000-INDEX.md grouped by date with index-only links.
 
-Each date section lists items as: - [NNNN](transcripts/NNNN-YYYY-MM-DD-slug.md) - slug
+Each date section lists items as: - [NNNN](transcripts/NNNN-YYYY-MM-DD-slug.md) — slug
 
 ## [link_audit.py](../tools/link_audit.py)
 
@@ -91,6 +96,13 @@ Curated README link audit.
 
 Reports `docs/*.md` (excluding transcripts) that are not linked from
 README's File Map. Helps keep top-level navigation curated yet consistent.
+
+## [mentions_util.py](../tools/mentions_util.py)
+
+Mentions policy utilities shared by tools.
+
+Currently supports policy keys in agent_state.json:
+- keep_first_and_last_3: always keep the first mention and the last up to 3.
 
 ## [next_transcript_name.py](../tools/next_transcript_name.py)
 
@@ -156,6 +168,24 @@ Suggest a PAPR stub for governance-impacting changes (staged files).
 ## [sync_instance.py](../tools/sync_instance.py)
 
 No description available.
+
+## [transcript_presend.py](../tools/transcript_presend.py)
+
+Pre-send transcript helper (CLI wrapper).
+
+Creates a 'pending' transcript immediately on send, and can 'finalize' it
+after the assistant replies.
+
+Usage:
+  # Create a pending transcript with a title/summary
+  python tools/transcript_presend.py pending --title "..." --summary "..."
+
+  # Finalize a transcript by index (and optionally append assistant text)
+  python tools/transcript_presend.py finalize --index 0035 [--append path/to/assistant.txt]
+
+Notes:
+- This is a convenience for local workflows; it does not integrate into the
+  chat client automatically. Use it in your terminal or script wrapper.
 
 ## [transcripts_add_headers.py](../tools/transcripts_add_headers.py)
 
