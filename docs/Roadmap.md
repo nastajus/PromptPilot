@@ -15,14 +15,8 @@ Single backlog: Now / Next / Later / Done / Defer.
 - Wire roadmap_ingest to auto-propose items with confirm step [0015](transcripts/0015-2025-10-27-three-transcripts-and-abcde.md)
 - Formalize roles routing (framework/app) to choose PAPR vs ADR [0014](transcripts/0014-2025-10-27-gaps-and-plan.md)
 
-## Later
-- Promote PromptPilot to a reusable template [0005](transcripts/0005-2025-10-24-subtree-commits.md)
-- Add optional automation (pre-commit hooks, transcript indexer) [0008](transcripts/0008-2025-10-25-roadmap-policies-file-structure.md)
-- Finalize minimal docs and playbooks [0001](transcripts/0001-2025-10-24-kickoff.md)
-- Choose stack and scope for the sample app [0001](transcripts/0001-2025-10-24-kickoff.md)
-- Bootstrap app and wire CI basics [0005](transcripts/0005-2025-10-24-subtree-commits.md)
-- Extract docs into a reusable template repo [0005](transcripts/0005-2025-10-24-subtree-commits.md)
 
+ - VS Code extension for pre-send transcript capture [0035](transcripts/0035-2025-11-03-learning-journal-grouping-and-presend-tool.md)
 
 ## Done
 - ~~Stand up transcript logging and export path~~ (2025-10-26) [0001](transcripts/0001-2025-10-24-kickoff.md)
@@ -43,6 +37,7 @@ Single backlog: Now / Next / Later / Done / Defer.
 - M1: Framework ready (Phase 1 complete)
 - M2: Placeholder Test Driver app created and driven end-to-end by PromptPilot (Phase 2 base)
 - M3: Template repo published and reused
+
 
 
 
