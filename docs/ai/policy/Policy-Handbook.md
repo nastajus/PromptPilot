@@ -1,4 +1,4 @@
-﻿# Policy Handbook
+# Policy Handbook
 
 Single home for PromptPilot operational policies. Agent-Contract defines scope and precedence; this handbook defines the operating rules.
 
@@ -29,7 +29,7 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 - Moved with a note (e.g., reprioritized) and a transcript reference.
 - Add a fourth section, Done, for completed items. When work completes, move the item to Done and apply strikethrough formatting (e.g., `~~Item~~`).
 - Done entries must include the completion date in parentheses, e.g., `~~Item~~ (2025-10-26)`.
-- Every roadmap item (Now/Next/Later/Done) should include a source link to the originating transcript using indexâ€'only labels: `[0001](transcripts/0001-YYYY-MM-DD-*.md)`.
+- Every roadmap item (Now/Next/Later/Done) should include a source link to the originating transcript using index�'only labels: `[0001](transcripts/0001-YYYY-MM-DD-*.md)`.
 
 ## Link Hygiene
 - Any markdown reference to a repository `.md` file must be a clickable link `[text](path)` (not a bare code span).
@@ -39,11 +39,11 @@ Single home for PromptPilot operational policies. Agent-Contract defines scope a
 
 ## Roadmap Tooling
 - Use `tools/roadmap_done_date.py` to append missing completion dates in Done items.
-- Use `tools/roadmap_validate_sources.py` to verify each item includes a transcript source link (indexâ€'only display).
-- Use `tools/roadmap_rewrite_links.py` to rewrite roadmap links to indexâ€'only display `[0001]`.
+- Use `tools/roadmap_validate_sources.py` to verify each item includes a transcript source link (index�'only display).
+- Use `tools/roadmap_rewrite_links.py` to rewrite roadmap links to index�'only display `[0001]`.
 
 ## Git Hooks & Commit Strategy
-- Transcript pre-commit hook: enabled. A transcript file for today's date must be staged (one prompt → one new file); commits without it are blocked.
+- Transcript pre-commit hook: enabled. A transcript file for today's date must be staged (one prompt ? one new file); commits without it are blocked.
 - Ref-link audit pre-commit hook: enabled; see [Runbook](process/Runbook.md). Hook runs `python tools/ref_link_audit.py`.
 - Commit grouping: group related changes into logical commits per prompt; include transcripts and doc updates. Auto-committing at end of prompt is allowed under this policy and must be reflected in transcripts and changelog.
 
@@ -75,6 +75,7 @@ Checklist (per prompt)
 Decision-Log vs. Mini-PAPR
 - Mini-PAPR (Architecture): persistent design choices about structure, rules, or flows that shape future behavior.
 - Decision-Log (ai/Decision-Log): dated, prompt-scoped rationale for AI-specific decisions, experiments, or interim policies; may reference the corresponding ADR.
+
 
 
 
