@@ -3,6 +3,9 @@
 All notable changes to PromptPilot are documented here. Follow Keep a Changelog.
 
 ## [Unreleased]
+- Add RFCs.md and PADR-010 proposal for VS Code pre-send extension; Roadmap Later item added
+- Sanitize docs for smart quotes/dash/ellipsis issues
+- Migrate PADR-008 (references) to Learning-Journal; add grouped-by-date LJ indices
 - Clarify transcript uppercase formatting and per-prompt file naming with current date
 - Add clickable links across docs and file map
 - Strengthen automatic changelog and decision logging policies
@@ -20,3 +23,4 @@ All notable changes to PromptPilot are documented here. Follow Keep a Changelog.
 - Add duplication pattern, upgrade guide, and instance sync tool
 - Recommend git subtree; add Integration-Guide
 - Add refactor auto-detection for framework changes; clarify transcript auto-logging
+
