@@ -49,3 +49,6 @@ Grouped summaries by date.
 - [0034](transcripts/0034-2025-11-03-learning-format-and-policy-clarification.md) — Learning Journal format and policy clarification
 - [0035](transcripts/0035-2025-11-03-learning-journal-grouping-and-presend-tool.md) — Learning Journal grouping and pre-send tool
 
+## 2025-11-05
+- [0036](transcripts/0036-2025-11-05-vscode-presend-rfc-and-adr-refactor.md) — VS Code pre-send RFC, ADR migration, and sanitization
+
