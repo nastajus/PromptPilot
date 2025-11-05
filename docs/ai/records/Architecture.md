@@ -63,3 +63,10 @@ Status: Accepted
 Context: Some entries recorded as PADRs are not decisions but personal learnings and researchables that inform future architecture/governance.
 Decision: Introduce a human-facing `Learning-Journal` (docs/ai/records/Learning-Journal.md) to capture learnings, insights, and references. Reserve PADRs for discrete architectural decisions and their trade-offs.
 Consequences: Clearer separation between decisions (PADRs) and learnings; easier review for others while preserving author’s learning path.
+
+### PADR-010: Client pre-send capture (VS Code extension) – proposal
+Status: Proposed
+Context: To achieve hard guarantees for transcript capture, we need a client-side pre-send hook that writes the user prompt to docs/transcripts/ before assistant reply.
+Decision (pending): Explore a VS Code extension that triggers on ‘send’, creating a ‘Pending’ transcript and marking it ‘Final’ upon assistant reply; align with tools/transcript_presend.py.
+Consequences: Stronger reliability; introduces client dependency; staged rollout while maintaining current repo-side safeguards.
+
