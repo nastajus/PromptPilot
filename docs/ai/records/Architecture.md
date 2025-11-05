@@ -1,4 +1,4 @@
-Ôªø# Architecture
+# Architecture
 
 Keep this high-level. Record major choices as mini-PADRs inline.
 
@@ -41,11 +41,11 @@ Context: PromptPilot is an evolving epistemic system; document structure and rul
 Decision: Establish mini-PAPR auto-capture triggers and checklist (see [Policy-Handbook](../policy/Policy-Handbook.md), Mini-PAPR Auto-Capture section).
 Consequences: Reduced cognitive overhead; consistent capture of meaningful changes; improved traceability.
 
-### PADR-006: Why auto-transcript didn‚Äôt show before
+### PADR-006: Why auto-transcript didnít show before
 Status: Accepted
-Context: Users expected a new transcript file to appear automatically for every prompt. Some turns didn‚Äôt produce a transcript without an explicit follow‚Äëup.
+Context: Users expected a new transcript file to appear automatically for every prompt. Some turns didnít produce a transcript without an explicit follow-up.
 Decision: Record the explanation verbatim for future reference:
-‚ÄúThe assistant can only write files during its own turn; there‚Äôs no external hook to capture your prompt text pre‚Äësend. Pre‚Äëcommit checks run on commit, not on reply. That‚Äôs why I now write the transcript file at the start of my reply (policy toggle) and the hook enforces per‚Äëcommit presence. If you want a hard guarantee even before my reply, you need a client/editor ‚Äúpre‚Äësend‚Äù capture (e.g., a VS Code extension or harness middleware) that writes the prompt to docs/transcripts/ as you hit send.‚Äù
+ìThe assistant can only write files during its own turn; thereís no external hook to capture your prompt text pre-send. Pre-commit checks run on commit, not on reply. Thatís why I now write the transcript file at the start of my reply (policy toggle) and the hook enforces per-commit presence. If you want a hard guarantee even before my reply, you need a client/editor ìpre-sendî capture (e.g., a VS Code extension or harness middleware) that writes the prompt to docs/transcripts/ as you hit send.î
 Consequences: We add two safeguards the assistant controls (write-on-reply + pre-commit per-prompt enforcement). A hard guarantee requires client-side pre-send capture.
 
 ### PADR-007: CHANGELOG enforcement modes (proposal)
@@ -55,20 +55,11 @@ Decision (pending): Consider tightening enforcement to hard-fail when auto-appen
 Options:
 - A) Soft warn (current): append if possible; otherwise require manual CHANGELOG edit; enforcer fails only when governance files staged and CHANGELOG not staged.
 - B) Hard fail: if governance files are staged and no new bullets were auto-appended, block commit until a bullet is added (either auto or manual).
-Consequences: Hard fail increases signal and consistency but may interrupt flow; Soft warn is gentler but risks omissions. Recommendation: pilot A‚ÜíB once false positives are near-zero.
+Consequences: Hard fail increases signal and consistency but may interrupt flow; Soft warn is gentler but risks omissions. Recommendation: pilot A?B once false positives are near-zero.
 
-### PADR-008: References for Roadmap vs Changelog heuristics
-Status: Accepted
-Context: Clarify distinctions and best practices for auto-capture rules.
-Decision: Track key references to inform heuristics and review.
-References:
-- Keep a Changelog (release notes concision and structure)
-- ADR best practices (what merits an ADR/PADR vs decision log versus changelog)
-- Product roadmap vs release notes (scope, audience, and criteria differences)
-Consequences: Shared understanding anchors criteria; reduces ambiguity in auto-classification.
 
 ### PADR-009: Separate Learning Journal from PADRs
 Status: Accepted
 Context: Some entries recorded as PADRs are not decisions but personal learnings and researchables that inform future architecture/governance.
 Decision: Introduce a human-facing `Learning-Journal` (docs/ai/records/Learning-Journal.md) to capture learnings, insights, and references. Reserve PADRs for discrete architectural decisions and their trade-offs.
-Consequences: Clearer separation between decisions (PADRs) and learnings; easier review for others while preserving author‚Äôs learning path.
+Consequences: Clearer separation between decisions (PADRs) and learnings; easier review for others while preserving authorís learning path.
