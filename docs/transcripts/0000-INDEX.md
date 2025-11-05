@@ -52,4 +52,5 @@ Grouped summaries by date.
 ## 2025-11-05
 - [0036](transcripts/0036-2025-11-05-vscode-presend-rfc-and-adr-refactor.md) — VS Code pre-send RFC, ADR migration, and sanitization
 - [0037](transcripts/0037-2025-11-05-padr6-migrate-lj-mentions-policy-and-transcripts-format.md) — PADR-006 migration, mentions policy, transcript format
+- [0038](transcripts/0038-2025-11-05-sections-to-h3-padr6-fixes-lj-old-index-tools-guide-and-mentions.md) — H3 transcript sections, PADR6 fix, LJ old index, Tools-Guide, mentions helper
 
