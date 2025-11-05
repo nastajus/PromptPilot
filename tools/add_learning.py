@@ -1,4 +1,4 @@
-ï»¿"""Append a Learning entry to the Learning Journal.
+"""Append a Learning entry to the Learning Journal.
 
 Usage:
   python tools/add_learning.py --title "..." --notes "..." [--tags "a,b"] [--source transcripts/NNNN-YYYY-MM-DD-slug.md]
@@ -6,7 +6,7 @@ Usage:
 Writes a dated entry grouped by date with LJ index:
   ## YYYY-MM-DD
   ### [LJ-001] Title
-  Tags: tag1, tag2 â€¢ [000x](transcripts/...)
+  Tags: tag1, tag2 • [000x](transcripts/...)
   - note bullet(s)
 """
 import argparse
@@ -29,7 +29,7 @@ def build_block(idx: int, title: str, notes: str, tags: str | None, source: str 
     if source:
         name = Path(source).name
         sidx = name.split('-', 1)[0] if '-' in name else name
-        lines.append(f"Tags: {tag_text} â€¢ [{sidx}]({source})")
+        lines.append(f"Tags: {tag_text} • [{sidx}]({source})")
     else:
         lines.append(f"Tags: {tag_text}")
     for b in notes.strip().split('\n'):
@@ -86,3 +86,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
