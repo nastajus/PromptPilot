@@ -1,6 +1,6 @@
-﻿# Roadmap
+# Roadmap
 
-Single backlog: Now / Next / Later / Done.
+Single backlog: Now / Next / Later / Done / Defer.
 
 ## Now
 - Decide final layout for `framework/` (PromptPilot), `app/`, and `app/framework` instance [0003](transcripts/0003-2025-10-24-duplication-upgrades.md)
@@ -38,11 +38,12 @@ Single backlog: Now / Next / Later / Done.
 
 
 ## Defer
-- Bulletproof pre-send capture (client/editor hook) — reason: out-of-scope at present [0025](transcripts/0025-2025-11-02-defer-hard-capture.md)
+- Bulletproof pre-send capture (client/editor hook) � reason: out-of-scope at present [0025](transcripts/0025-2025-11-02-defer-hard-capture.md)
 ## Milestones (draft)
 - M1: Framework ready (Phase 1 complete)
 - M2: Placeholder Test Driver app created and driven end-to-end by PromptPilot (Phase 2 base)
 - M3: Template repo published and reused
+
 
 
 
