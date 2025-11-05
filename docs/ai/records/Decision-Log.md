@@ -23,3 +23,5 @@ Entries
 - 2025-11-02 - Policy: Add transcript date validator and require headers (Date/Index); impact: stronger integrity checks; follow-up: backfill headers
 - 2025-11-03 - Docs: Reformat Tools-Guide with clickable sections; impact: improved readability; follow-up: maintain via generator in pre-commit
 - 2025-11-03 - Docs: Add transcripts index (0000-INDEX.md) grouped by date; impact: faster navigation; follow-up: keep updated automatically
+
+- 2025-11-03 - Proposal: Explore VS Code pre-send extension for hard transcript guarantees; impact: stronger reliability; follow-up: draft RFC-001 and evaluate scope vs multi-editor support
